@@ -24,8 +24,8 @@ Welcome to the LorenaWiki wiki!
 
 ### **REACT**
 > > Redux: instalar en vsc --rfc+intro
-> > > {useState}
-> > > Fragment
+> > {useState}
+> > Fragment
 
 
 

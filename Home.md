@@ -22,7 +22,10 @@ Welcome to the LorenaWiki wiki!
 
 > Git branch: con git branch -d "nombre-rama" (elimino la rama local) "remotes/origin/nombre-rama" (elimino remoto)
 
-
+### **REACT**
+> > Redux: instalar en vsc --rfc+intro
+> > > {useState}
+> > > Fragment
 
 
 

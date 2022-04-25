@@ -18,7 +18,7 @@ Welcome to the LorenaWiki wiki!
 ### **GIT**
 > Git pull con errores de rama en local:
 > > Cuando quiero hacer un Pull, y en el repo local tengo para hacer push, NUNCA USAR UPSTREAM
-> > Con git reset --hard Head~3 ( hace un reset desde las ultimas 3 modificaciones,esto si tengo actualizado el repo remoto).
+> > Con git reset --hard HEAD~3 ( hace un reset desde las ultimas 3 modificaciones,esto si tengo actualizado el repo remoto).
 
 > Git branch: con git branch -d "nombre-rama" (elimino la rama local) "remotes/origin/nombre-rama" (elimino remoto)
 

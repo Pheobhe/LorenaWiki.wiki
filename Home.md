@@ -10,14 +10,31 @@ Welcome to the LorenaWiki wiki!
 
 ### **HC**
 
+> Base de Datos: exportar del servidor
+> > Producción en SPB: Export to Dump Proyect Folder (en importación a local eliminar "Definer='salud'@'172.16.1.215'" del archivo 
+> > historia_clinica.routines
+> > Configurar Config.php y Database.php
+> Aplicación:Bajarla desde producción
+
+
+***
+
+***
+
 # **DPIyCMJYDH**
 
+
+***
 ### **Clonar proyectos de Gitlab desde windows**
 > Instalar GitBash para windows
 > Sublime.text
 > Generar clave SSH en cada Pc que utilizo gitlab
 
+
+***
+
 ### **GIT**
+
 > **Git pull con errores de rama en local:**
 > > Cuando quiero hacer un Pull, y en el repo local tengo para hacer push, NUNCA USAR UPSTREAM
 > > Con git reset --hard HEAD~3 ( hace un reset desde las ultimas 3 modificaciones,esto si tengo actualizado el repo remoto).
@@ -60,10 +77,16 @@ Welcome to the LorenaWiki wiki!
 > > > > * style: Cambios de formato, tabulaciones, espacios o puntos y coma, etc; no afectan al usuario.
 > > > > * test: Añade tests o refactoriza uno existente.
 
+> > Comandos git [Comandos Git Basicos](https://www.freecodecamp.org/espanol/news/10-comandos-de-git-que-todo-desarrollador-deberia-saber/)
+
+***
+
 * * ### **REACT**
 > > * Redux: instalar en vsc --rfc+intro
 > > * {useState}
 > > * Fragment
+
+*** 
 
 ### **VSCODE y MARKDOWN**
 > > * Preview: ctrl + shift + V

@@ -27,6 +27,9 @@ Welcome to the LorenaWiki wiki!
 > > * {useState}
 > > * Fragment
 
+### **VSCODE y MARKDOWN**
+> > * Preview: ctrl + shift + V
+
 
 
 

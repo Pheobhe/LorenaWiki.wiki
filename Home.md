@@ -16,11 +16,35 @@ Welcome to the LorenaWiki wiki!
 > Generar clave SSH en cada Pc que utilizo gitlab
 
 ### **GIT**
-> Git pull con errores de rama en local:
+> **Git pull con errores de rama en local:**
 > > Cuando quiero hacer un Pull, y en el repo local tengo para hacer push, NUNCA USAR UPSTREAM
 > > Con git reset --hard HEAD~3 ( hace un reset desde las ultimas 3 modificaciones,esto si tengo actualizado el repo remoto).
 
-> Git branch: con git branch -d "nombre-rama" (elimino la rama local) "remotes/origin/nombre-rama" (elimino remoto)
+> **Git branch:** con git branch -d "nombre-rama" (elimino la rama local) "remotes/origin/nombre-rama" (elimino remoto)
+
+> **Buenas prácticas para escribir commits en Git:**
+> 1. Usa el verbo imperativo (Add, Change, Fix, Remove, …)
+> >Aunque el mensaje puede sonar un poco borde, el verbo presente es una forma de expresar la acción que se realiza en el commit. Por 
+> > ejemplo, Add significa que se añade un nuevo archivo, Change significa que se modifica un archivo existente y Fix significa que se arregla un bug.
+
+> **Lo mejor es que el mensaje del commit complete esta frase:** “Si aplico este commit, entonces este commit…”
+> > …add a new search feature (…añadir una nueva función de búsqueda)
+> > …fix a problem with the topbar (…solucionar un problema con la barra superior)
+> > …change the default system color(…cambiar el color del sistema predeterminado)
+> > …remove a random notification (…eliminar una notificación aleatoria)
+
+> 2. Usa como máximo 50 carácteres para tu mensaje de commit
+> 3. Añade todo el contexto que sea necesario en el cuerpo del mensaje de commit
+> >  A veces necesitas proveer de más contexto a tu commit. Para ello, en lugar de saturar el sumario del commit, añade información que sea 
+> >  necesaria en el cuerpo del mensaje.
+> >  Puedes lograrlo usando **git commit -m "Add summary of commit" -m "This is a message to add more context."** pero en estos casos lo 
+> >  mejor es que uses directamente git commit de esta forma:  **git commit**
+
+
+
+
+
+
 
 ### **REACT**
 > > * Redux: instalar en vsc --rfc+intro

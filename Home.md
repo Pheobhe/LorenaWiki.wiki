@@ -10,6 +10,8 @@ Welcome to the LorenaWiki wiki!
 
 ### **HC**
 
+# **DPIyCMJYDH**
+
 ### **Clonar proyectos de Gitlab desde windows**
 > Instalar GitBash para windows
 > Sublime.text
@@ -39,7 +41,9 @@ Welcome to the LorenaWiki wiki!
 > >  necesaria en el cuerpo del mensaje.
 > >  Puedes lograrlo usando **git commit -m "Add summary of commit" -m "This is a message to add more context."** pero en estos casos lo 
 > >  mejor es que uses directamente git commit de esta forma:  **git commit**
-
+> 4. Usa un prefijo para tus commits para hacerlos más semánticos
+> > Cuando un proyecto crece, es necesario que existan ciertas reglas para que el historial sea legible. Para ello, puedes añadir un prefijo > > para darle más significado a los commits que realizas. A esto se le llama commits semánticos y se haría de la siguiente manera:
+                 <tipo-de-commit>[scope]: <descripcion>
 
 
 

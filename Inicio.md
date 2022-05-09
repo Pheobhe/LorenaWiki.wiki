@@ -90,7 +90,7 @@ Lorena Wiki DPIyCMJYDDHH
 ### **VSCODE y MARKDOWN**
 > > * Preview: ctrl + shift + V
 > > > * Cuando no funciona VSC con Code . 
-> > > > * sudo apparmor_parser -r /etc/apparmor.d/*snap-confine*
+> > > > * sudo apparmor_parser -r /etc/apparmor.d/*snap-confine** 
 > > > > * sudo apparmor_parser -r /var/lib/snapd/apparmor/profiles/snap-confine*
 
 

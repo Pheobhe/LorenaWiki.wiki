@@ -1,6 +1,6 @@
  
 ***
-# GITBASH como Administrador
+## GITBASH como Administrador
 > >  git config --global user.name 'Lorena Defalco'
 > >  git config --global user.email 'ledefa.mjus@gmail.com'
 
@@ -31,7 +31,7 @@
 ## Hacer todo el proceso y ejecuto:
 > > > > cat ~/.ssh/id_rsa.pub  esta clave la copio en gitlab preferencias clave ssh, que es lo mismo que copiarla desde el archivo/carpeta
 
-# git clone con ruta ssh 
+##  git clone con ruta ssh 
 > se copia a dire del proyecto en git lab y se usa el comando en gita bash con la carpeta del repositorio vacia
 > con comando ls probamos y aparece el directorio
 > una vez hecho, ejecuto GBash desde la carpeta del proyecto

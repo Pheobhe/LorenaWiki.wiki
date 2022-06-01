@@ -44,4 +44,6 @@
 5. git commit -m "aca pongo el cambio que quiero hacer"
 6. git push -u origin master (para subir)
 7. git pull (para bajar al repo)
-
+8. git log --oneline (historial de commit)
+9. git log --oneline --graph
+10. git log --oneline --graph --decorate --all

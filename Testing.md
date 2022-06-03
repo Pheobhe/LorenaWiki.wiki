@@ -4,5 +4,8 @@
  
 ***
 
-# Tuto
+# Tuto Testing
 https://profile.es/blog/que-es-el-testing-de-software/
+
+# Tuto QA (Quality Assurance/seguro de calidad)
+https://profile.es/blog/qa-en-el-desarrollo-de-software/

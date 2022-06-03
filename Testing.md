@@ -1,7 +1,7 @@
 # Seminarios de Brian
 * [Parte 1](https://www.youtube.com/watch?v=U9vjQa89Xjg)
 * [Parte 2](https://www.youtube.com/watch?v=gEoMsQNSaDw)
- 
+* [Testing para Todos](https://www.youtube.com/watch?v=9b8zcDVWM9M)
 ***
 
 # Tuto Testing

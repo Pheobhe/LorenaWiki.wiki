@@ -31,3 +31,6 @@
 4. sudo apt install ./discord.deb
 
 ***
+
+### Instalar Docker
+ [Link] https://docs.docker.com/engine/install/ubuntu/

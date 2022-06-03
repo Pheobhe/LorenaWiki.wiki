@@ -36,3 +36,12 @@
  
 Link 
 > https://docs.docker.com/engine/install/ubuntu/
+
+### Instalar Jest
+ 
+Link 
+> https://www.youtube.com/watch?v=VpYSV2D-9NM
+
+> Tener instalado node.js
+> en Terminal iniciar npm : npm init REVISAR 
+

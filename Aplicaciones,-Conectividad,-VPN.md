@@ -28,5 +28,6 @@
 1. sudo apt update
 2. cd ~/Descargas
 3. wget -O discord.deb "https://discordapp.com/api/download?platform=linux&format=deb"
+4. sudo apt install ./discord.deb
 
 ***

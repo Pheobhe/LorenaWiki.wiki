@@ -2,6 +2,24 @@
 > 1. Recordar copiar la versión del paquete descargado
 > 2. Recordar verificar la versión del SO
 
+###"(ERROR 1045 (28000): Acceso denegado para el usuario 'root'@'localhost' (con contraseña: SÍ)"
+[Solucion](https://dev-to.translate.goog/navidmansuri5155/how-to-slow-error-1045-28000-access-denied-for-user-root-localhost-using-password-yes-33cp?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=sc)
+
+### Instalar Mysql Workbench
+> sudo apt-get update
+> sudo apt-get upgrade
+> mysql --version (verificar version de msql e instalacion)
+> sudo apt-get install mysql-server
+> man mysql (comandos con los que podemos trabajar)
+> mysql -u -root -p (para el passw) 
+> Error: ERROR 1045 (28000): Access denied for user '-root'@'localhost' (using password: NO)
+> Entro como super usuario usando: Sudo su
+
+> apt update
+> apt upgrade
+
+> mysql -u root -p (sin el guion del root)
+
 ### Permisos cuando quiero acceder local
 > Para mi usuario root@localhost mysql durante la instalación, se le asignó un complemento llamado auth_socket, que permite que el usuario 
 > "root" de Unix inicie sesión como un usuario "root" de mysql sin contraseña, pero no permite iniciar sesión como otro usuario de Unix.  
@@ -10,5 +28,5 @@
 > > > enter "sudo mysql"
 > > > Verá "mysql >", lo que significa que se ha conectado a mysql como usuario 'raíz' de Unix y puede escribir consultas SQL.
 > > > ingrese la consulta SQL para cambiar la forma en que iniciará sesión:
-> > > ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'your_new_password';
+> > > ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
 

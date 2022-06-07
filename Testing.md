@@ -19,4 +19,5 @@ https://www.youtube.com/watch?v=_DzBez4qMi0&t=3s
 ## Instalar RunJS
 > sudo snap install runjs --edge
 > > Desde terminal en VSC: "node tests/suma_test.js" (con el nombre del test pruebo el error)
+> > Usando Console.assert()
 ***

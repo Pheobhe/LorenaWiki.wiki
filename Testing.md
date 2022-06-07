@@ -15,7 +15,17 @@ https://profile.es/blog/qa-en-el-desarrollo-de-software/
 
 # Testing Midudev
 https://www.youtube.com/watch?v=_DzBez4qMi0&t=3s
+***
+## Instalar Jest
+>  En la terminal de vsc: "npm install jest --save-dev"  o lo que es igual "npm install jest -D" (-dev es de develop)
+> >  Configurar package.json 
+> >  "jest":{
+> >  "testEnvironment" : "node"
+> >  
 
+***
+
+***
 ## Instalar RunJS
 >  sudo snap install runjs --edge
 > >  Desde terminal en VSC: "node tests/suma_test.js" (con el nombre del test pruebo el error)

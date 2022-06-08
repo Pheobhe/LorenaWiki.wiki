@@ -25,11 +25,13 @@ https://www.youtube.com/watch?v=_DzBez4qMi0&t=3s
 >  Se crea un new file por cada __test__
 >  Para poder usar modules, tipo import y export, hay que agregar:
 > > Al archivo Package.json, se modifica en linea 8:
+> >
 > > > REEMPLAZAR: "test": "echo \"Error: no test specified\" && exit 1" POR
 > > > node --experimental-vm-modules node_modules/jest/bin/jest.js
 >
 > EN JS ES CON REQUIRE
 > > Se agrega debajo esta linea :
+> >
 > > >"test:watch": "npm run test -- --watchAll" que es para correr en la terminal los test cada vez que hago un cambio y lo guardo
 
 > >  "jest":{

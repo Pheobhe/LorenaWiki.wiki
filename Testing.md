@@ -35,7 +35,10 @@ https://www.youtube.com/watch?v=_DzBez4qMi0&t=3s
 > > >"test:watch": "npm run test -- --watchAll" que es para correr en la terminal los test cada vez que hago un cambio y lo guardo
 
 > >  "jest":{
-> >  "testEnvironment" : "node"
+> >  "testEnvironment" : "node"}
+> > 
+> >  "env":{
+> >  "jest" : "true"}
 > >  "test":"jest --verbose" en scripts utilizando el flags verbose
 
 ***

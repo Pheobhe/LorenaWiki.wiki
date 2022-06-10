@@ -37,6 +37,8 @@
 Link 
 > https://docs.docker.com/engine/install/ubuntu/
 
+***
+
 ### Instalar Jest
  
 Link 
@@ -45,3 +47,14 @@ Link
 > Tener instalado node.js
 > en Terminal iniciar npm : npm init REVISAR 
 
+***
+
+### Instalar/Actualizar Google Chrome
+ 
+Link 
+> https://www.gruponw.com/noticias-de-colombia-y-el-mundo/nwarticle/157/3/instalar-actualizar-google-chrome-linux-ubuntu-14#:~:text=Despu%C3%A9s%20de%20a%C3%B1adir%20el%20repositorio,con%20la%20versi%C3%B3n%20estable%20reciente.
+
+> wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
+> sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
+> sudo apt-get
+> sudo apt-get install google-chrome-stable

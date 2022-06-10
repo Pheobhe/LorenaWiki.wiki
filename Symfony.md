@@ -1,6 +1,10 @@
 # Informacion y todo lo referente al framework
 
 https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=op,sc
+Es importante el ordend e instalacion: 
+1. xampp
+2. composer
+3. symfony
 
 ***
 # Recursos formativos gratuitos:
@@ -13,4 +17,10 @@ https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=e
 * HTML/CSS: [Responsive Web Design Certification (300 horas en Inglés)](https://www.freecodecamp.org/learn/#responsive-web-design)
 * Dentro de la plataforma [symfonycasts.com](https://symfonycasts.com/)
 * Composer: [Wonderful World of Composer (15 minutos aprox. en Inglés)](https://symfonycasts.com/screencast/composer)
+
+***
+### Crear un nuevo proyecto
+ https://www.youtube.com/watch?v=9OUvACXdxFs
+ 
+ symfony new MyApp --webapp
 

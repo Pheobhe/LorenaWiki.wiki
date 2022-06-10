@@ -1,1 +1,16 @@
-gr
+# Informacion y todo lo referente al framework
+
+https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=op,sc
+
+***
+# Recursos formativos gratuitos:
+
+* [English for Developers: 15 recursos para aprender por tu cuenta](https://www.dataart.com.ar/news/english-for-developers-15-recursos-para-aprender-por-tu-cuenta/).
+
+* Dentro de la plataforma [codigofacilito.com](https://codigofacilito.com/):
+* PHP y PHP OOP: [Curso de PHP 7 Básico Gratis (6 horas aprox. en Español)](https://codigofacilito.com/cursos/php7)
+* Dentro de la plataforma [freecodecamp.org/learn](https://www.freecodecamp.org/learn) tenéis el currículum formativo de:
+* HTML/CSS: [Responsive Web Design Certification (300 horas en Inglés)](https://www.freecodecamp.org/learn/#responsive-web-design)
+* Dentro de la plataforma [symfonycasts.com](https://symfonycasts.com/)
+* Composer: [Wonderful World of Composer (15 minutos aprox. en Inglés)](https://symfonycasts.com/screencast/composer)
+

@@ -15,6 +15,7 @@ https://profile.es/blog/qa-en-el-desarrollo-de-software/
 
 # Testing Midudev
 https://www.youtube.com/watch?v=_DzBez4qMi0&t=3s
+https://www.youtube.com/watch?v=_xxVJdGNMrs
 ***
 ## Instalar Jest
 >  

@@ -1,3 +1,6 @@
+**Para hacer testing tengo que tener en cuenta siempre que dependo del framework que voy a utilizar para desarrollar el proyecto**
+ > Hay algunos que tienen su propia estructura y otros utilizan herramientas externas para testear
+***
 # Seminarios de Brian
 * [Parte 1](https://www.youtube.com/watch?v=U9vjQa89Xjg)
 * [Parte 2](https://www.youtube.com/watch?v=gEoMsQNSaDw)

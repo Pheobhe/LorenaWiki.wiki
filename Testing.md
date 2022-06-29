@@ -7,8 +7,12 @@
 * [Testing para Todos](https://www.youtube.com/watch?v=9b8zcDVWM9M)
 ***
 
-# Tuto Testing
-https://profile.es/blog/que-es-el-testing-de-software/
+# Tutos Testing
+> > Documentacion para Testing en Symfony:
+> > > https://symfony.com/doc/current/testing.html
+
+> > Documentacion para Testing Otros:
+> > > https://profile.es/blog/que-es-el-testing-de-software/
 
 ***
 # Tuto QA (Quality Assurance/seguro de calidad)

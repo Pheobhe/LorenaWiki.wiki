@@ -2,9 +2,9 @@
 
 https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=op,sc
 Es importante el ordend e instalacion: 
-1. xampp
-2. composer
-3. symfony
+1. xampp     https://www.apachefriends.org/es/index.html
+2. composer  https://getcomposer.org/download/
+3. symfony   https://symfony.com/doc/current/setup.html
 
 ***
 # Recursos formativos gratuitos:

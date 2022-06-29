@@ -6,11 +6,12 @@ Es importante el orden de instalacion:
 1. xampp     https://www.apachefriends.org/es/index.html
 2. composer  https://getcomposer.org/download/  
 > > sudo php composer-setup.php --filename=composer --install-dir=/bin
-3. symfony   https://symfony.com/doc/current/setup.html (insall Symfony CLI, Linux-Debian/Ubuntu)
 
-
+3. symfony   https://symfony.com/doc/current/setup.html 
+> > Insall Symfony CLI para Linux-Debian/Ubuntu
 
  En caso de error cuando quiero crear un proyecto nuevo, mirar si están instaladas las dependencias:
+
 1. Ejecutar : symfony check:requirements
 > > En mi caso me faltaban; php8.1 xml, dom, y pdo
 

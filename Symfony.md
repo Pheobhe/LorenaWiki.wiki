@@ -4,9 +4,24 @@ https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=e
 
 Es importante el orden de instalacion: 
 1. xampp     https://www.apachefriends.org/es/index.html
-2. composer  https://getcomposer.org/download/  Muy viejo pero explica como instalar composer : https://www.youtube.com/watch?v=VfwhOS9VmzE
+2. composer  https://getcomposer.org/download/  
+> > sudo php composer-setup.php --filename=composer --install-dir=/bin
 3. symfony   https://symfony.com/doc/current/setup.html (insall Symfony CLI, Linux-Debian/Ubuntu)
 
+
+
+ En caso de error cuando quiero crear un proyecto nuevo, mirar si están instaladas las dependencias:
+1. Ejecutar : symfony check:requirements
+> > En mi caso me faltaban; php8.1 xml, dom, y pdo
+
+2. Así que los instale de esta manera
+> > sudo apt install php8.1-xml php8.1-dom php8.1-pdo 
+
+3. Verifico la version con: 
+> > composer -v
+
+4. Ayuda 
+> > composer -h  
 ***
 https://symfony.com/doc/current/testing.html
 ***
@@ -34,6 +49,7 @@ https://symfony.com/doc/current/testing.html
 ***
 ### Crear un nuevo proyecto
  https://www.youtube.com/watch?v=9OUvACXdxFs
- 
+
+ symfony new proyecto-prueba --version="6.0.*" --webapp
  symfony new MyApp --webapp
 

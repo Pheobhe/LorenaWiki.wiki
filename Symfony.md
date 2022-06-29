@@ -8,6 +8,12 @@ Es importante el orden de instalacion:
 3. symfony   https://symfony.com/doc/current/setup.html (insall Symfony CLI, Linux-Debian/Ubuntu)
 
 ***
+
+> Desinstalar/eliminar el paquete php-symfony-console:
+> > sudo apt remove php-symfony-console
+> > sudo apt autoclean && sudo apt autoremove
+
+***
 > Crear un nuevo Proyecto nuevo:
 > > Primer comando, lo ejecuto en la carpeta donde quiero que se descargue : symfony new --webapp my_proyect
 > > Luego el proyecto symfony new my_proyect

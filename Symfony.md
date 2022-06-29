@@ -24,7 +24,8 @@ Es importante el orden de instalacion:
 4. Ayuda 
 > > composer -h  
 ***
-https://symfony.com/doc/current/testing.html
+Documentacion para Testing
+> > https://symfony.com/doc/current/testing.html
 ***
 > Desinstalar/eliminar el paquete php-symfony-console:
 > > sudo apt remove php-symfony-console

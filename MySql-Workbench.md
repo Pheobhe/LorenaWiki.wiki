@@ -6,7 +6,8 @@
 [Solucion](https://dev-to.translate.goog/navidmansuri5155/how-to-slow-error-1045-28000-access-denied-for-user-root-localhost-using-password-yes-33cp?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=sc)
 
 ### Instalar Xampp
-[Tuto Xampp](https://todoxampp.com/descargar-e-instalar-xampp-para-linux-ubuntu/#descargar_xampp)
+> Ver version de Xampp "php -v"
+> > [Tuto Xampp](https://todoxampp.com/descargar-e-instalar-xampp-para-linux-ubuntu/#descargar_xampp)
 
 ### Instalar Mysql Workbench
 [Tuto Instalacion](https://www.youtube.com/watch?v=_RauQZZlBaA)

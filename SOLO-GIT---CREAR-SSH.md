@@ -47,3 +47,4 @@
 8. git log --oneline (historial de commit)
 9. git log --oneline --graph
 10. git log --oneline --graph --decorate --all
+11. git reset --hard HEAD~3 (para volver a modificaciones anteriores)

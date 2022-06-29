@@ -1,10 +1,16 @@
 # Informacion y todo lo referente al framework
 
 https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=op,sc
-Es importante el ordend e instalacion: 
+
+Es importante el orden de instalacion: 
 1. xampp     https://www.apachefriends.org/es/index.html
 2. composer  https://getcomposer.org/download/
 3. symfony   https://symfony.com/doc/current/setup.html (insall Symfony CLI, Linux-Debian/Ubuntu)
+
+***
+> Crear un nuevo Proyecto nuevo:
+> > Primer comando, lo ejecuto en la carpeta donde quiero que se descargue : symfony new --webapp my_proyect
+> > Luego el proyecto symfony new my_proyect
 
 ***
 # Recursos formativos gratuitos:

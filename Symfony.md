@@ -8,7 +8,8 @@ Es importante el orden de instalacion:
 3. symfony   https://symfony.com/doc/current/setup.html (insall Symfony CLI, Linux-Debian/Ubuntu)
 
 ***
-
+https://symfony.com/doc/current/testing.html
+***
 > Desinstalar/eliminar el paquete php-symfony-console:
 > > sudo apt remove php-symfony-console
 > > sudo apt autoclean && sudo apt autoremove

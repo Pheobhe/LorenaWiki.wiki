@@ -33,10 +33,16 @@ Es importante el orden de instalacion:
 > > sudo apt autoclean && sudo apt autoremove
 
 ***
-> Crear un nuevo Proyecto nuevo:
-> > Primer comando, lo ejecuto en la carpeta donde quiero que se descargue : symfony new --webapp my_proyect
-> > Luego el proyecto symfony new my_proyect
+### Crear un nuevo Proyecto nuevo:
+> > Primer comando, lo ejecuto en la carpeta donde quiero que se descargue :
+  > > > symfony new --webapp my_proyect (es para crear app web, descarga dependencias y librerias necesarias
+> > Si necesitamos un proyecto con menos librerías y menos dependencias ejecutamos el siguiente comando:
+  > > > symfony new my_proyect (apl. consolas o microservicios)
 
+***
+### Correr la app creada:
+> > Desde la terminal en la carpeta ejecuto:
+> > > symfony serve 
 ***
 # Recursos formativos gratuitos:
 

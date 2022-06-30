@@ -24,8 +24,9 @@ Es importante el orden de instalacion:
 4. Ayuda 
 > > composer -h  
 ***
-Documentacion para Testing
+# Documentacion para Testing
 > > https://symfony.com/doc/current/testing.html
+
 ***
 > Desinstalar/eliminar el paquete php-symfony-console:
 > > sudo apt remove php-symfony-console
@@ -55,3 +56,8 @@ Documentacion para Testing
  symfony new proyecto-prueba --version="6.0.*" --webapp
  symfony new MyApp --webapp
 
+***
+# Correr los testeos del Proyecto
+> docker-compose exec php ash (con docker-compose up antes : BESTIA)
+
+***

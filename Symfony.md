@@ -46,6 +46,15 @@ Es importante el orden de instalacion:
 ***
 # Recursos formativos gratuitos:
 
+## Symfony: dfbastidas:
+
+1. Introducción e Instalación:  https://www.youtube.com/watch?v=9OUvACXdxFs
+2. Estructura de archivos y carpetas: https://www.youtube.com/watch?v=K__IflCj_Nw
+3. Herramienta Composer: https://www.youtube.com/watch?v=MEi_tIFKheE&t=6s
+4. Entidades: https://www.youtube.com/watch?v=97dHndtgIqE
+
+## Otros:
+
 * [English for Developers: 15 recursos para aprender por tu cuenta](https://www.dataart.com.ar/news/english-for-developers-15-recursos-para-aprender-por-tu-cuenta/).
 
 * Dentro de la plataforma [codigofacilito.com](https://codigofacilito.com/):

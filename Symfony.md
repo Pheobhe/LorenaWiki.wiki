@@ -28,6 +28,9 @@ Es importante el orden de instalacion:
 > > https://symfony.com/doc/current/testing.html
 
 ***
+# Documentacion para Database
+> > https://symfony.com/doc/current/doctrine.html
+***
 > Desinstalar/eliminar el paquete php-symfony-console:
 > > sudo apt remove php-symfony-console
 > > sudo apt autoclean && sudo apt autoremove

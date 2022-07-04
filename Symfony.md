@@ -56,11 +56,13 @@ Es importante el orden de instalacion:
 > > > php bin/console make:entity
 
 > > > > Genero la tabla, y los controladores
-       1. Hago la clase
-       2. me pregunta por el controlador
-       3. Te pregunta los test
-       4. symfony server:start (lo corro)
+       * Hago la clase
+       * me pregunta por el controlador
+       * Te pregunta los test
+       * symfony server:start (lo corro)
+
 > > > php bin/console make:controller ProductController
+
 > > > > composer require --dev phpunit/phpunit
 
 ***

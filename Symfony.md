@@ -3,6 +3,7 @@
 https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=op,sc
 
 Es importante el orden de instalacion: 
+
 1. xampp     https://www.apachefriends.org/es/index.html
 2. composer  https://getcomposer.org/download/  
 > > sudo php composer-setup.php --filename=composer --install-dir=/bin
@@ -28,6 +29,11 @@ Es importante el orden de instalacion:
 > > https://symfony.com/doc/current/testing.html
 
 ***
+# Para correr los test instalar
+> > > composer require --dev symfony/test-pack
+> > > composer require --dev phpunit/phpunit
+
+***
 # Documentacion para Database
 > > https://symfony.com/doc/current/doctrine.html
 ***
@@ -36,16 +42,27 @@ Es importante el orden de instalacion:
 > > sudo apt autoclean && sudo apt autoremove
 
 ***
-### Crear un nuevo Proyecto nuevo:
+## Crear un nuevo Proyecto nuevo:
 > > Primer comando, lo ejecuto en la carpeta donde quiero que se descargue :
   > > > symfony new --webapp my_proyect (es para crear app web, descarga dependencias y librerias necesarias
 > > Si necesitamos un proyecto con menos librerías y menos dependencias ejecutamos el siguiente comando:
   > > > symfony new my_proyect (apl. consolas o microservicios)
 
-***
-### Correr la app creada:
+## Correr la app creada:
 > > Desde la terminal en la carpeta ejecuto:
 > > > symfony serve 
+> > > http://127.0.0.1:33569/remedio/
+> > > php bin/console make:crud (genera abm)
+> > > php bin/console make:entity
+
+> > > > Genero la tabla, y los controladores
+       1. Hago la clase
+       2. me pregunta por el controlador
+       3. Te pregunta los test
+       4. symfony server:start (lo corro)
+> > > php bin/console make:controller ProductController
+> > > > composer require --dev phpunit/phpunit
+
 ***
 # Recursos formativos gratuitos:
 

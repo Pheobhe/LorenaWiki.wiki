@@ -47,19 +47,48 @@ Es importante el orden de instalacion:
   > > > symfony new --webapp my_proyect (es para crear app web, descarga dependencias y librerias necesarias
 > > Si necesitamos un proyecto con menos librerías y menos dependencias ejecutamos el siguiente comando:
   > > > symfony new my_proyect (apl. consolas o microservicios)
-
-## Correr la app creada:
+   ## Correr la app creada:
 > > Desde la terminal en la carpeta ejecuto:
-> > > symfony serve 
-> > > http://127.0.0.1:33569/remedio/
-> > > php bin/console make:crud (genera abm)
-> > > php bin/console make:entity
 
-> > > > Genero la tabla, y los controladores
+> > > *symfony server:start* 
+> > > http://127.0.0.1:######
+
+> Con php bin/console (Help)
+
+> Con php bin/concsole make (los help)
+
+> php bin/console make:entity
+
+> > Hago la clase, le asigno los campos y los tipos de datos
+
+> > Genero la tabla, y los controladores
+
        * Hago la clase
+
        * me pregunta por el controlador
+
        * Te pregunta los test
+
        * symfony server:start (lo corro)
+
+
+
+
+>  php bin/console make:crud 
+
+> >  Genero un abm proporcionando el nombre de la clase
+
+> Con doctrine:database:create 
+
+> > creo la base de datos
+
+> Con doctrine:schema:update
+
+> > modifico la bd creada, el update funciona con *--force*
+
+>  doctrine:schema:drop    
+                   
+>  doctrine:schema:update     
 
 > > > php bin/console make:controller ProductController
 

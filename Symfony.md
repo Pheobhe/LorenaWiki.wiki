@@ -124,6 +124,8 @@ Es importante el orden de instalacion:
 
 ***
 # Correr los testeos del Proyecto
+
 > docker-compose exec php ash (con docker-compose up antes : BESTIA)
 
+> php bin/phpunit tests/"la carpeta del test"/"nombre del test.php"
 ***

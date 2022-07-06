@@ -5,40 +5,53 @@ https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=e
 Es importante el orden de instalacion: 
 
 1. xampp     https://www.apachefriends.org/es/index.html
+
 2. composer  https://getcomposer.org/download/  
+
 > > sudo php composer-setup.php --filename=composer --install-dir=/bin
 
 3. symfony   https://symfony.com/doc/current/setup.html 
+
 > > Insall Symfony CLI para Linux-Debian/Ubuntu
 
  En caso de error cuando quiero crear un proyecto nuevo, mirar si están instaladas las dependencias:
 
 1. Ejecutar : symfony check:requirements
+
 > > En mi caso me faltaban; php8.1 xml, dom, y pdo
 
 2. Así que los instale de esta manera
+
 > > sudo apt install php8.1-xml php8.1-dom php8.1-pdo 
 
-3. Verifico la version con: 
+3. Verifico la versión con: 
+
 > > composer -v
 
 4. Ayuda 
+
 > > composer -h  
 ***
 # Documentacion para Testing
+
 > > https://symfony.com/doc/current/testing.html
 
 ***
 # Para correr los test instalar
+
 > > > composer require --dev symfony/test-pack
+
 > > > composer require --dev phpunit/phpunit
 
 ***
 # Documentacion para Database
+
 > > https://symfony.com/doc/current/doctrine.html
 ***
 > Desinstalar/eliminar el paquete php-symfony-console:
+
 > > sudo apt remove php-symfony-console
+
 > > sudo apt autoclean && sudo apt autoremove
 
 ***

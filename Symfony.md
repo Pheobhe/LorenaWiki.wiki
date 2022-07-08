@@ -66,6 +66,17 @@ Es importante el orden de instalacion:
 > > > *symfony server:start* 
 > > > http://127.0.0.1:######
 
+#Errores:
+> > con php my admin: con docker ps veo los contenedores, copio el numero de cada uno y los bajo con docker stop
+
+> > luego hago un docker-compose down -v
+> > docker-compose build
+> > docker-compose up
+> > y ya en otra terminal:
+> > > docker-compose exec php ash
+
+> > > php bin/console d:f:l y YES y purga la base de datos
+
 > Con php bin/console (Help)
 
 > Con php bin/concsole make (los help)

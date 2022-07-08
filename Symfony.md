@@ -107,8 +107,18 @@ Es importante el orden de instalacion:
        * Te pregunta los test
 
        * symfony server:start (lo corro)
+> Errores en local en caso que haga un clone nuevamnerte de la aplicacion.
+
+![image](https://user-images.githubusercontent.com/88856308/178017533-1acb8761-a677-423b-bad8-90f084e17180.png)
+
+> > sudo apt install php8.1-gd (donde coloco la version del phpx.x-el archivo que muestra la ext.
+> > y vuelvo a correr composer install
+
+***
 
 > server php localhost:8080
+
+***
 
 
 >  php bin/console make:crud 

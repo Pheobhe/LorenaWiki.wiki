@@ -56,32 +56,45 @@ Es importante el orden de instalacion:
 
 ***
 ## Crear un nuevo Proyecto nuevo:
+
 > > Primer comando, lo ejecuto en la carpeta donde quiero que se descargue :
-  > > > symfony new --webapp my_proyect (es para crear app web, descarga dependencias y librerias necesarias
+  
+> > > symfony new --webapp my_proyect (es para crear app web, descarga dependencias y librerias necesarias
+
 > > Si necesitamos un proyecto con menos librerías y menos dependencias ejecutamos el siguiente comando:
+
   > > > symfony new my_proyect (apl. consolas o microservicios)
+
    ## Correr la app creada:
+
 > > Desde la terminal en la carpeta ejecuto:
 
 > > > *symfony server:start* 
+
 > > > http://127.0.0.1:######
 
 #Errores:
 > > con php my admin: con docker ps veo los contenedores, copio el numero de cada uno y los bajo con docker stop
 
 > > luego hago un docker-compose down -v
+
 > > docker-compose build
+
 > > docker-compose up
+
 > > y ya en otra terminal:
+
 > > > docker-compose exec php ash
 
 > > > php bin/console d:f:l y YES y purga la base de datos
 
-> Con php bin/console (Help)
+> > > > Con php bin/console (Help)
 
-> Con php bin/concsole make (los help)
+> > > >  Con php bin/concsole make (los help)
 
-> php bin/console make:entity
+> > > > php bin/console make:entity
+
+
 
 > > Hago la clase, le asigno los campos y los tipos de datos
 
@@ -95,7 +108,7 @@ Es importante el orden de instalacion:
 
        * symfony server:start (lo corro)
 
-
+> server php localhost:8080
 
 
 >  php bin/console make:crud 

@@ -4,16 +4,27 @@
 # Testing en Symfony
 ## PHPUnit
 > Ejemplo:
+
 > > public function testIfCanCreateOrganism(): void
+
 > >  {
+
 > >         // chequea que se cree un organismo
+
 > >        $organism = new Organism();
+
 > >         $organism->setName('OrganismoTest-2');   //establece el nombre
+
 > >         $this->entityManager->persist($organism);  
+
 > >         $this->entityManager->flush();
+
 > >         $valueToTest = $organism->getName();
+
 > >         // chequea que el nombre este bien y que se realizo bien la creación 
+
 > >         $this->assertEquals(1, $organism->getId());
+
 > >     }
 
 > > El método persist() le dice a Doctrine que administre el objeto $organism. Esto todavía no ejecuta ninguna sentencia en la base de datos.

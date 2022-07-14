@@ -6,6 +6,9 @@
 [Testing en phpUnit](https://diego.com.es/unit-tests-en-symfony)
 
 [Unit Testing de cero](https://medium.com/@emilianozublena/unit-testing-con-phpunit-parte-1-148c6d73e822)
+
+[Unit Testing parte2](https://medium.com/@emilianozublena/unit-testing-con-phpunit-parte-2-2b3f0b32d45c)
+
 > Ejemplo:
 
 > > public function testIfCanCreateOrganism(): void

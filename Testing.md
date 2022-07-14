@@ -43,16 +43,16 @@ Doctrine proporciona una librería que permite cargar datos de testing programá
 > Ejecutar tests para un determinado archivo o directorio se hace como sigue:
 
 > ####  Ejecutar todos los tests de la aplicación
-> $ phpunit
+> $ php bin/phpunit
 
 > #### ejecutar todos los tests del directorio /Util
-> $ phpunit tests/AppBundle/Util
+> $ php bin/phpunit tests/AppBundle/Util
 
 > #### ejecutar los tests de la clase Calculator
-> $ phpunit tests/AppBundle/Util/CalculatorTest.php
+> $ php bin/phpunit tests/AppBundle/Util/CalculatorTest.php
 
 > #### ejecutar los tests de todo el bundle
-> $ phpunit tests/AppBundle/
+> $ php bin/phpunit tests/AppBundle/
 
 
 

@@ -1,6 +1,37 @@
 **Para hacer testing tengo que tener en cuenta siempre que dependo del framework que voy a utilizar para desarrollar el proyecto**
  > Hay algunos que tienen su propia estructura y otros utilizan herramientas externas para testear
 ***
+# Testing en Symfony
+## PHPUnit
+> Ejemplo:
+> > public function testIfCanCreateOrganism(): void
+> >  {
+> >         // chequea que se cree un organismo
+> >        $organism = new Organism();
+> >         $organism->setName('OrganismoTest-2');   //establece el nombre
+> >         $this->entityManager->persist($organism);  
+> >         $this->entityManager->flush();
+> >         $valueToTest = $organism->getName();
+> >         // chequea que el nombre este bien y que se realizo bien la creación 
+> >         $this->assertEquals(1, $organism->getId());
+> >     }
+
+> > El método persist() le dice a Doctrine que administre el objeto $organism. Esto todavía no ejecuta ninguna sentencia en la base de datos.
+
+> > Cuando se llama al método flush(), Doctrine mira entre los objetos que administra si hay alguno que también requiera ser persistido. En este ejemplo, el objeto $organism no se ha persistido todavía, por lo que el entity manager ejecuta una sentencia INSERT y se crea una fila en la tabla organismo.
+
+> > Ya que Doctrine está pendiente de todas las entidades administradas, cuando llamas al método flush() ejecuta las sentencias en el orden correcto. Utiliza [sentencias preparadas](http://diego.com.es/sentencias-preparadas-en-php) cacheadas para mejorar el rendimiento. Por ejemplo, si persistes un total de 100 objetos Organism y llamas a flush(), Doctrine ejecutará 100 sentencias INSERT en una sóla sentencia preparada.
+
+> > Cuando se crean o actualizan objetos, el workflow es siempre el mismo. Si a Doctrine se le dice que cree un nuevo registro que ya existe, sabe actualizarlo, mediante una sentencia UPDATE en lugar de INSERT.
+
+Doctrine proporciona una librería que permite cargar datos de testing programáticamente en el proyecto, con el [DoctrineFixturesBundle](https://symfony.com/doc/current/bundles/DoctrineFixturesBundle/index.html)
+
+
+
+
+
+
+***
 # Seminarios de Brian
 * [Parte 1](https://www.youtube.com/watch?v=U9vjQa89Xjg)
 * [Parte 2](https://www.youtube.com/watch?v=gEoMsQNSaDw)

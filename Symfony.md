@@ -125,7 +125,10 @@ Es importante el orden de instalacion:
 
 > >  Genero un abm proporcionando el nombre de la clase
 
+
 > Con php bin/console doctrine:database:create
+
+> > > Recordar modificar el archivo .env para la conexión a la bd
 
 > > creo la base de datos
 

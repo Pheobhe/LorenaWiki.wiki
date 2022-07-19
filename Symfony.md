@@ -125,17 +125,17 @@ Es importante el orden de instalacion:
 
 > >  Genero un abm proporcionando el nombre de la clase
 
-> Con doctrine:database:create 
+> Con php bin/console doctrine:database:create
 
 > > creo la base de datos
 
-> Con doctrine:schema:update
+> Con php bin/console doctrine:schema:update
 
 > > modifico la bd creada, el update funciona con *--force*
 
->  doctrine:schema:drop    
+>  php bin/console doctrine:schema:drop    
                    
->  doctrine:schema:update     
+>  php bin/console doctrine:schema:update     
 
 > > > php bin/console make:controller ProductController
 

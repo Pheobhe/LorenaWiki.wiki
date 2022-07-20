@@ -132,13 +132,13 @@ Es importante el orden de instalacion:
 
 > > creo la base de datos
 
-> Con php bin/console doctrine:schema:update
+> Con php bin/console doctrine:schema:update --force
 
 > > modifico la bd creada, el update funciona con *--force*
 
 >  php bin/console doctrine:schema:drop    
                    
->  php bin/console doctrine:schema:update     
+>  php bin/console doctrine:schema:update --force    
 
 > > > php bin/console make:controller ProductController
 

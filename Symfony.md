@@ -152,7 +152,11 @@ Es importante el orden de instalacion:
 1. Introducción e Instalación:  https://www.youtube.com/watch?v=9OUvACXdxFs
 2. Estructura de archivos y carpetas: https://www.youtube.com/watch?v=K__IflCj_Nw
 3. Herramienta Composer: https://www.youtube.com/watch?v=MEi_tIFKheE&t=6s
-4. Entidades: https://www.youtube.com/watch?v=97dHndtgIqE
+4. Entidades: https://www.youtube.com/watch?v=97dHndtgIqE  
+ 
+> > Crea el user(revisar)
+
+5. Relaciones: https://www.youtube.com/watch?v=W3NdN-6gcak
 
 ## Otros:
 

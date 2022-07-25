@@ -147,12 +147,18 @@ Es importante el orden de instalacion:
 ***
 # Recursos formativos gratuitos:
 
+
 ## Symfony: dfbastidas:
 
 1. Introducción e Instalación:  https://www.youtube.com/watch?v=9OUvACXdxFs
 2. Estructura de archivos y carpetas: https://www.youtube.com/watch?v=K__IflCj_Nw
 3. Herramienta Composer: https://www.youtube.com/watch?v=MEi_tIFKheE&t=6s
 4. Entidades: https://www.youtube.com/watch?v=97dHndtgIqE  
+
+
+## Symfony: Latte And Code:
+
+4. Base de datos e integracion con dotrine: https://www.youtube.com/watch?v=e_3ycxP02ig&list=PLC8ntN5__iMIAy9V6XO37Dx_bQ5V7zc-h&index=4
  
 > > Crea el user(revisar)
 

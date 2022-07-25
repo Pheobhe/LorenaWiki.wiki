@@ -27,6 +27,8 @@
 
 ## Nuevo user en mysql
 
+[phpmyadmin](https://www.digitalocean.com/community/tutorials/crear-un-nuevo-usuario-y-otorgarle-permisos-en-mysql-es)
+
 > CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
 
 > GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';

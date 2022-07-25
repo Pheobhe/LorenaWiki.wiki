@@ -25,6 +25,17 @@
 
 > mysql -u root -p (sin el guion del root)
 
+## Nuevo user en mysql
+
+> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
+
+> GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
+
+> FLUSH PRIVILEGES;;
+
+
+mysql -h localhost -u root -p
+
 ### Permisos cuando quiero acceder local
 > Para mi usuario root@localhost mysql durante la instalación, se le asignó un complemento llamado auth_socket, que permite que el usuario 
 > "root" de Unix inicie sesión como un usuario "root" de mysql sin contraseña, pero no permite iniciar sesión como otro usuario de Unix.  

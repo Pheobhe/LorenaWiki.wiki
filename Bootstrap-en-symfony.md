@@ -2,6 +2,8 @@ composer require symfony/webpack-encore-bundle
 
 # instructions:
 
-  * Install Yarn and run yarn install
+  * npm install
 
-  * Start the development server: yarn encore dev-server
+  * npm install @symfony/webpack-encore --save-dev
+
+ * npm install bootstrap

@@ -1,4 +1,4 @@
-# Correrlo ejecutando:
+[Cardinalida para idiotas](https://www.youtube.com/watch?v=f5ZB05OWNCM)# Correrlo ejecutando:
 
 > docker-compose exec php ash
 

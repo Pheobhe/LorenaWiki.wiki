@@ -150,19 +150,13 @@ Es importante el orden de instalacion:
 
 ## Symfony: dfbastidas:
 
-1. Introducción e Instalación:  https://www.youtube.com/watch?v=9OUvACXdxFs
-2. Estructura de archivos y carpetas: https://www.youtube.com/watch?v=K__IflCj_Nw
-3. Herramienta Composer: https://www.youtube.com/watch?v=MEi_tIFKheE&t=6s
-4. Entidades: https://www.youtube.com/watch?v=97dHndtgIqE  
+[Lista Bastidas Symfony](https://www.youtube.com/playlist?list=PLDbrnXa6SAzU83fjbPnZ0mkxaklPSEZip)
 
 
 ## Symfony: Latte And Code:
 
-4. Base de datos e integracion con dotrine: https://www.youtube.com/watch?v=e_3ycxP02ig&list=PLC8ntN5__iMIAy9V6XO37Dx_bQ5V7zc-h&index=4
- 
-> > Crea el user(revisar)
-
-5. Relaciones: https://www.youtube.com/watch?v=W3NdN-6gcak
+https://www.youtube.com/watch?v=AUmpOVXFmOw&list=PLC8ntN5__iMJGuQHtRaswkAPkMYdtO7me
+[Lista Symfoni Latte And Code](https://www.youtube.com/watch?v=cYCCCgrFSi4&list=PLC8ntN5__iMIAy9V6XO37Dx_bQ5V7zc-h)
 
 ## Otros:
 

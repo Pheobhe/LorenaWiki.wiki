@@ -147,7 +147,7 @@ Es importante el orden de instalacion:
 ***
 # Recursos formativos gratuitos:
 
-
+## https://refactoring.guru/refactoring/smells
 ## Symfony: dfbastidas:
 
 [Lista Bastidas Symfony](https://www.youtube.com/playlist?list=PLDbrnXa6SAzU83fjbPnZ0mkxaklPSEZip)

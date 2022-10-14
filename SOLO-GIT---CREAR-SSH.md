@@ -1,5 +1,8 @@
  
 ***
+
+> > IMPORTANTE: Cuando vuelvo a fabrica el celu tengo que entrar a gitlab, edit profile, account saco el factor y lo vuelvo a generar, me tira un QR, y lo uso para ambos SO.
+
 ## GITBASH como Administrador
 > >  git config --global user.name 'Lorena Defalco'
 > >  git config --global user.email 'ledefa.mjus@gmail.com'

@@ -26,7 +26,11 @@
 
 ### VPN MJUS
 
->> Descargar la carpeta de mi correo oficial de mjus, descomprimirla y agregar una nueva conexión vpn desde "Importar desde archivo". Aunque >> aparezcan los datos cargados, recargar desde la misma ubicación los certificados, sino no funciona, agregar usuario, y ambas pass
+>> Descargar la carpeta de mi correo oficial de mjus con fecha 14/11/22, descomprimirla y agregar una nueva conexión vpn desde "Importar 
+>> desde archivo". Aunque aparezcan los datos cargados, recargar desde la misma ubicación los certificados, sino no funciona, agregar
+>> usuario, y ambas pass.
+
+***
 
 ### Instalar Discord
 

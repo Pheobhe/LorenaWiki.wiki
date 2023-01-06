@@ -55,11 +55,11 @@
 
 ## GITBASH como Acces Token para Push
 
- git init --initial-branch=main
- git remote add origin git@gitlab.com:min-jus-gba-informatica-global/min-jus-gba-informatica/salud-penitenciaria/unificado.git
- git add .
- git commit -m "Initial commit"
- git push -u origin main
+1. git init --initial-branch=main
+2. git remote add origin git@gitlab.com:min-jus-gba-informatica-global/min-jus-gba-informatica/salud-penitenciaria/unificado.git
+3. git add .
+4. git commit -m "Initial commit"
+5. git push -u origin main
 
 >  user: consola
 >  pass: glpat-iGt6vnGsKWZuusydcCyU

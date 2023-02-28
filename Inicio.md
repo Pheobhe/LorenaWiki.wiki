@@ -10,8 +10,8 @@ Lorena Wiki DPIyCMJYDDHH
 ### **HC**
 
 > Base de Datos: exportar del servidor
-> > Producción en SPB: Export to Dump Proyect Folder (en importación a local eliminar "Definer='salud'@'172.16.1.215'" del archivo 
-> > historia_clinica.routines
+> > Producción en SPB: Export to Dump Proyect Folder (en importación a local eliminar " /*!50013 DEFINER=`salud`@`172.16.1.215` SQL SECURITY DEFINER */ " del archivo 
+> > farmacia.routines
 > > Configurar Config.php y Database.php
 > Aplicación:Bajarla desde producción
 

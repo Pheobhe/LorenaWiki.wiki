@@ -1,0 +1,27 @@
+# Proyecto Alcaidias Penitenciarias:
+
+* * Clonar desde gitLab el proyecto a local por https
+* * Instalar composer y npm 
+> > > >  composer install, composer update, composer dump-autoload;
+> > > >  npm install, npm update;
+* * Instalar
+> > > > sudo apt-get install php-xml
+> > > > sudo apt-get install php-bcmath
+> > > > composer require laravel/framework
+* * Correr
+> > > > sudo php artisan migrate o sudo php artisan migrate:fresh --seed
+* * Para correr la aplicacion:
+> > > > php artisan serve
+> > > > npm run dev
+> > > > localhost:8000/destinos
+
+* * Conexocciones Mysql:
+> > DB_CONNECTION=sqlite 
+> > DB_CONNECTION=mysql 
+> > DB_HOST=127.0.0.1 
+> > DB_PORT=3306
+> > DB_DATABASE=laravel
+> > DB_USERNAME=root /userAlc
+> > DB_PASSWORD=root /123456
+> > touch database/database.sqlite
+*** Me tiro error de usuario con mysql: ver en apartdao 

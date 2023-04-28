@@ -24,4 +24,5 @@
 > > DB_USERNAME=root /userAlc
 > > DB_PASSWORD=root /123456
 > > touch database/database.sqlite
-*** Me tiro error de usuario con mysql: ver en apartado :[Mysql](https://github.com/Pheobhe/LorenaWiki/wiki/MySql-Workbench)
+* * * Me tiro error de usuario con mysql: ver en apartado :[Mysql](https://github.com/Pheobhe/LorenaWiki/wiki/MySql-Workbench)
+* * * Ademas habilitar permisos de escritura con : sudo chmod -R 777 storage/   

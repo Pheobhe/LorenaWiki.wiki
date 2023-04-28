@@ -1,3 +1,15 @@
+# Para restablecer la contraseña:
+
+* Detener mysql: sudo /etc/init.d/mysql stop o sudo service mysql stop
+* Inicie MySQL en modo seguro: sudo mysqld_safe --skip-grant-tables &
+* Inicie sesión en MySQL usando root: mysql -u root
+* Seleccione la base de datos MySQL para usar: use mysql;
+* Restablecer la contraseña: ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
+* Vaciar los privilegios:FLUSH PRIVILEGES;
+* Quit
+* Reiniciar el servidor: sudo service mysql start
+* Iniciar sesión con una nueva contraseña : mysql -u root -p
+* *En mi caso al root, le puse P: rrot y al userAlc: p 123456.
 
 [Link Instalacion en Ubuntu](https://muylinux.xyz/como-instalar-mysql-workbench-en-ubuntu-20-04/)
 > 1. Recordar copiar la versión del paquete descargado

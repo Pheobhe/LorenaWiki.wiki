@@ -9,6 +9,7 @@
 * Quit
 * Reiniciar el servidor: sudo service mysql start
 * Iniciar sesión con una nueva contraseña : mysql -u root -p
+* ver bases de datos: dentro de mysql : sudo mysql --user=root mysql : show databases;
 * *En mi caso al root, le puse P: rrot y al userAlc: p 123456.
 
 [Link Instalacion en Ubuntu](https://muylinux.xyz/como-instalar-mysql-workbench-en-ubuntu-20-04/)

@@ -15,14 +15,15 @@
 > > > > npm run dev
 > > > > localhost:8000/destinos
 
-* * Conexocciones Mysql:
-> > DB_CONNECTION=sqlite 
-> > DB_CONNECTION=mysql 
-> > DB_HOST=127.0.0.1 
-> > DB_PORT=3306
-> > DB_DATABASE=laravel
-> > DB_USERNAME=root /userAlc
-> > DB_PASSWORD=root /123456
-> > touch database/database.sqlite
-* * * Me tiro error de usuario con mysql: ver en apartado :[Mysql](https://github.com/Pheobhe/LorenaWiki/wiki/MySql-Workbench)
-* * * Ademas habilitar permisos de escritura con : sudo chmod -R 777 storage/   
+* * Conexiones Mysql:
+* * DB_CONNECTION=sqlite 
+* * DB_CONNECTION=mysql 
+* * DB_HOST=127.0.0.1 
+* * DB_PORT=3306
+* * DB_DATABASE=laravel
+* * DB_USERNAME=root /userAlc
+* * DB_PASSWORD=root /123456
+* * touch database/database.sqlite
+
+* *  Me tiro error de usuario con mysql: ver en apartado :[Mysql](https://github.com/Pheobhe/LorenaWiki/wiki/MySql-Workbench)
+* *  Ademas habilitar permisos de escritura con : sudo chmod -R 777 storage/   

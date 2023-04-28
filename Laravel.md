@@ -24,4 +24,4 @@
 > > DB_USERNAME=root /userAlc
 > > DB_PASSWORD=root /123456
 > > touch database/database.sqlite
-*** Me tiro error de usuario con mysql: ver en apartdao 
+*** Me tiro error de usuario con mysql: ver en apartado :[Mysql](https://github.com/Pheobhe/LorenaWiki/wiki/MySql-Workbench)

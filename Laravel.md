@@ -27,3 +27,10 @@
 
 * *  Me tiro error de usuario con mysql: ver en apartado :[Mysql](https://github.com/Pheobhe/LorenaWiki/wiki/MySql-Workbench)
 * *  Ademas habilitar permisos de escritura con : sudo chmod -R 777 storage/   
+
+# Migraciones (cuando no carga la bd)
+> Desde consola de la app: 
+> > docker compose exec bash
+> > docker compose exec bash db
+> > docker compose exec app bash
+> > php artisan db:seed

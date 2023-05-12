@@ -30,7 +30,7 @@
 
 # Migraciones (cuando no carga la bd)
 > Desde consola de la app: 
-> > docker compose exec bash
-> > docker compose exec bash db
-> > docker compose exec app bash
-> > php artisan db:seed
+* * docker compose exec bash
+* * docker compose exec bash db
+* * docker compose exec app bash
+* * php artisan db:seed

@@ -52,7 +52,6 @@
 10. git log --oneline --graph --decorate --all
 11. git reset --hard HEAD~3 (para volver a modificaciones anteriores)
 
-
 ## GITBASH como Acces Token para Push
 
 1. git init --initial-branch=main

@@ -11,7 +11,7 @@ https://cli.vuejs.org/#getting-started cli.vuejs
 ## Correr
 
 * cd started
-* sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssnpm run serve
+* run serve
 
 ### En vscode:
 * vueinit es para que una vez instaladas las extenciones te genere la estructura

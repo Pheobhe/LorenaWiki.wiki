@@ -33,3 +33,7 @@
 * * Una vez levantada la app, correr ambos para levantar la bd:
     * * docker compose exec app bash
     * * php artisan db:seed
+
+
+# Archivo .env:
+* cp env.example --no -cache

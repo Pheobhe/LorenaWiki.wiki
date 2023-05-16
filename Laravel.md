@@ -37,3 +37,5 @@
 
 # Archivo .env:
 * cp env.example --no -cache
+
+# Miro: https://miro.com/app/board/uXjVP1rzBak=/

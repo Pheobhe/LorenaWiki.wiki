@@ -103,6 +103,16 @@ ver en apartado :[Mysql](https://github.com/Pheobhe/LorenaWiki/wiki/MySql-Workbe
 ```
 
 ```
+php artisan migrate:fresh  (borra todos los datos ficticios)
+
+```
+```
+php artisan db:seed  (agrega todos los datos ficticios)
+
+```
+
+
+```
   php artisan db:seed
 
 ```

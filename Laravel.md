@@ -125,6 +125,20 @@ docker compose exec app bash:
 php artisan make:model ValorConsolidado
 
 ```
+## Crear Migraciones
+
+```
+php artisan make:migration 
+Nombre? = create_el_nombre (por convención)
+
+```
+## Crear Factory
+
+```
+php artisan make:factory 
+Nombre? = NombreFactory (por convención)
+
+```
 # Archivo .env:
 
 ```

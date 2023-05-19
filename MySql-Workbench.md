@@ -37,13 +37,17 @@
 > apt update
 > apt upgrade
 
-> mysql -u root -p (sin el guion del root)
+> sudo mysql -u root -p (sin el guion del root)
 
 ## Nuevo user en mysql
 
 [phpmyadmin](https://www.digitalocean.com/community/tutorials/crear-un-nuevo-usuario-y-otorgarle-permisos-en-mysql-es)
 
-> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';
+> CREATE USER ‘newuser’@’%’ IDENTIFIED BY ‘user_password’;
+
+> ver privilegios de ese user SHOW GRANTS FOR ‘username’@’localhost’;
+
+> asigno los permisos para esa bd en especifico : GRANT type_of_permission ON database_name.table_name TO ‘username’@’localhost’;
 
 > GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
 

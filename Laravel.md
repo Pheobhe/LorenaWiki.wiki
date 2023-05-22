@@ -125,6 +125,13 @@ docker compose exec app bash:
 php artisan make:model ValorConsolidado
 
 ```
+
+# Crear Model, Factory y Controller
+```
+php artisan make:model ValorConsolidado -mfc
+
+```
+
 ## Crear Migraciones
 
 ```

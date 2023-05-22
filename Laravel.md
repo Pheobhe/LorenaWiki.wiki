@@ -111,6 +111,8 @@ php artisan make:model ValorConsolidado
 ```
 php artisan make:model ValorConsolidado -mfc
 ```
+[Crear -mfc separados o completos](https://codeanddeploy-com.translate.goog/blog/laravel/how-to-create-model-in-laravel-8?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=sc)
+
 
 ## Crear Migraciones
 

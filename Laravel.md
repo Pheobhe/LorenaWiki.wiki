@@ -10,21 +10,21 @@ php artisan --version
 ```
 
 ```
- Instalar composer y npm 
+Instalar composer y npm 
 ```
 
 ```
- composer install
- composer update
- composer dump-autoload
+composer install
+composer update
+composer dump-autoload
 ```
 
 ```
- npm install
+npm install
 ```
 
 ```
- npm update
+npm update
 ```
 
 * Instalar
@@ -96,10 +96,6 @@ php artisan migrate:fresh  (borra todos los datos ficticios)
 ```
 ```
 php artisan db:seed  (agrega todos los datos ficticios)
-```
-
-```
-  php artisan db:seed
 ```
 
 # Crear Modelo

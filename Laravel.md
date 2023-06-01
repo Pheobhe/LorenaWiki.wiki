@@ -130,3 +130,12 @@ Nombre? = NombreFactory (por convención)
  cp env.example --no -cache
 ```
 # Miro: https://miro.com/app/board/uXjVP1rzBak=/
+
+
+# Test
+```
+Crear tess: php artisan make:test CommentTest
+```
+```
+Correr test : php artisan test
+```

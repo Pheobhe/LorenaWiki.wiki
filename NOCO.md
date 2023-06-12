@@ -1,1 +1,15 @@
-https://noco-dev.mjus.gba.gob.ar/dashboard/#/nc/p_whft7qgpegb6jh/table/md_scbmv1tzlunt36
+# Oficina de Inclusion
+
+```
+[Oficina de Inclusion](https://noco-dev.mjus.gba.gob.ar/dashboard/#/nc/p_whft7qgpegb6jh)
+
+```
+
+```
+https://drive.google.com/drive/folders/1tpkpbQR27ZyNZNcyL7zo_YSwc4cVbSQb?usp=sharing
+```
+
+```
+https://drive.google.com/drive/folders/1y7-2letBAW4s3G4BzEDr8AYJ_f5sw9kY?usp=sharing
+```
+

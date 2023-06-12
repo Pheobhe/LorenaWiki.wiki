@@ -10,3 +10,7 @@
 https://drive.google.com/drive/folders/1y7-2letBAW4s3G4BzEDr8AYJ_f5sw9kY?usp=sharing
 ```
 
+10.42.8.33:9494
+ user root
+password noco_db: dpicpwd
+

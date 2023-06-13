@@ -9,9 +9,12 @@
 ```
 https://drive.google.com/drive/folders/1y7-2letBAW4s3G4BzEDr8AYJ_f5sw9kY?usp=sharing
 ```
+# Entrar a bd
+```
+http://10.42.8.33:9970/
+Server: 10.42.8.33:9494
+User: root
+Password : dpicpwd
 
-10.42.8.33:9494
- user root
-password noco_db: dpicpwd
-
+```
 https://panda.mjus.gba.gob.ar/api/nacionalidades/    con vpn

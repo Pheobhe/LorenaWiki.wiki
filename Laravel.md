@@ -139,3 +139,7 @@ Crear tess: php artisan make:test CommentTest
 ```
 Correr test : php artisan test
 ```
+
+```
+Correr un solo test: php artisan test --filter +nombredeltest
+```

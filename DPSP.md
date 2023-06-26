@@ -22,14 +22,11 @@ $config['base_url'] = 'https://www.spb.gba.gov.ar/farmacia'; X $config['base_url
 
 ```
 
-```
-
-```
-#Libreria
+# Libreria:
 
 
 ```
- acceder por Remmina
+ Acceder por Remmina
 ```
 
 ```

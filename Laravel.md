@@ -100,7 +100,7 @@ php artisan db:seed  (agrega todos los datos ficticios)
 
 # Crear Modelo
 ```
-docker compose exec app bash:
+docker compose exec app bash
 ```
 ```
 php artisan make:model ValorConsolidado

@@ -133,6 +133,9 @@ Nombre? = NombreFactory (por convención)
 
 
 # Test
+
+[Tuto test en laravel](https://youtube.com/playlist?list=PLDYiB4l8VPZa-2tNcgPZYpPuHo-zZBxHY)
+
 ```
 Crear tess: php artisan make:test CommentTest
 ```

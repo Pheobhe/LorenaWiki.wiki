@@ -1,4 +1,7 @@
 ####  Orden usuarios firmantes:
- 1. Agente
- 2. Director de Personal + Revisor (que es el mismo) Lujan
- 3. Superior directo
+ 1. Agente + Revisor (que es el mismo) Lujan
+ 2. Superior directo
+ 3. Director de Personal 
+
+![image](https://github.com/Pheobhe/LorenaWiki/assets/88856308/c4488f8e-036a-4e64-a90c-64ffd24718a2)
+

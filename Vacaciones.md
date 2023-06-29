@@ -1,4 +1,4 @@
 ####  Orden usuarios firmantes:
  1. Agente
- 2. Superior directo
- 3. Director de Personal + Revisor (que es el mismo)
+ 2. Director de Personal + Revisor (que es el mismo) Lujan
+ 3. Superior directo

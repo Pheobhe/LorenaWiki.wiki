@@ -1,5 +1,15 @@
 # [Documentacion](https://laravel.com/docs/10.x)
 
+
+```
+Crear proyecto: composer create-project laravel/laravel "nombre del proyecto"
+```
+
+```
+Correr proyecto: cd "nombre del proyecto"  +   php artisan serve
+```
+
+
 # Proyecto Alcaidias Penitenciarias:
 
 ```

@@ -1,5 +1,6 @@
 # [Documentacion](https://laravel.com/docs/10.x)
 
+# Crear y correr
 
 ```
 Crear proyecto: composer create-project laravel/laravel "nombre del proyecto"

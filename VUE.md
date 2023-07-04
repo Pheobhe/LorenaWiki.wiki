@@ -18,3 +18,7 @@ https://cli.vuejs.org/#getting-started cli.vuejs
 
 ## Curso Principiantes
 https://www.udemy.com/course/vue-3-js-iniciate-en-este-framework/learn/lecture/23228112#overview
+
+## Curso de Frontend
+[pol](https://youtu.be/aXM3qL4Ukbg)
+[vue]( https://www.youtube.com/watch?v=juQlmq2qrJk&list=PLGgUs9P1eAW0_pEDQjiCMNW517MB8nz00&index=22 (editado))

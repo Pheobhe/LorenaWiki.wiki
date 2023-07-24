@@ -14,6 +14,11 @@ database.php:
  'database' => 'farmacia', idem
 
 ```
+### Creación de usuarios
+
+```
+Mediante remmina server salud  10.42.8.81 a workbench, sino desde windows en mi note: tienen que agregar nombre, legajo, correo oficial y rol.
+```
 
 ```
 config.php:

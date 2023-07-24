@@ -159,3 +159,8 @@ Correr test : php artisan test
 ```
 Correr un solo test: php artisan test --filter +nombredeltest
 ```
+
+```
+Super es la prueba para laravel
+```
+

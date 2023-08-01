@@ -8,30 +8,30 @@ Lorena Wiki DPIyCMJYDDHH
 > Aplicación:Bajarla desde producción
 
 ### Consultas para ubicar la diferencias de stock:
-
+```
 Filtro el medicamento desde farmacia central, en Consulta, General, por articulo,
 Exporto a xls y controlo cada lote, inventario, vencimiento y tamaño.
 Luego ejecuto las consultas en la bd para verificar los datos.
-
+```
 ### Ingresos:
-´´´´
+```
 SELECT * FROM farmacia.ingreso_medicamento  where id_medicamento = 668 and tamano = 10 and lote = 'LIC129 (R)';
-´´´´
-´´´´
+```
+```
 SELECT * FROM farmacia.ingresox_medicamento where id_medicamento = 668 and tamano = 10 and lote = 'LIC129 (R)';
-´´´´
-´´´´
+```
+```
 SELECT * FROM farmacia.devolucion_medicamento where id_medicamento = 668 and tamano = 10 and lote = 'LIC129 (R)';
-´´´´
+```
 
 ### Egresos:
 
-´´´´
+```
 SELECT * FROM farmacia.egreso_medicamento where id_medicamento = 668 and tamano = 10 and lote = 'LIC129 (R)';
-´´´´
-´´´´
+```
+```
 SELECT * FROM farmacia.egreso_temp where id_medicamento = 668 and tamano = 10 and lote = 'LIC129 (R)';
-´´´´
+```
 ### **HC**
 
 > Base de Datos: exportar del servidor

@@ -37,7 +37,6 @@ pol
 
 ```
 https://www.youtube.com/watch?v=iW13Ih1nTKQ
-https://youtu.be/aXM3qL4Ukbg
 
 ```
 otro

@@ -3,22 +3,49 @@
 https://cli.vuejs.org/#getting-started cli.vuejs
 
 ## Armar una carpeta:
+```
 * Crear una carpeta, dentro de ella la del proyecto y abrir un terminal
-* Ejecutar: vue create started
-* Da 3 opciones el ejemplo lo toma con manual (principiante)
-* Babel y web app  vue 3.x  y ficheros de conf dedicados :son las selecciones para crear la app
+```
+```
+ Ejecutar: vue create started
+```
+```
+ Da 3 opciones el ejemplo lo toma con manual (principiante)
+```
+```
+Babel y web app  vue 3.x  y ficheros de conf dedicados :son las selecciones para crear la app
+```
 
 ## Correr
+```
+ cd started
+```
 
-* cd started
-* npm run serve
-
+```
+ npm run serve
+```
 ### En vscode:
-* vueinit es para que una vez instaladas las extenciones te genere la estructura
-
+```
+ vueinit es para que una vez instaladas las extenciones te genere la estructura
+```
 ## Curso Principiantes
 https://www.udemy.com/course/vue-3-js-iniciate-en-este-framework/learn/lecture/23228112#overview
 
 ## Curso de Frontend
-[pol](https://youtu.be/aXM3qL4Ukbg)
-[vue]( https://www.youtube.com/watch?v=juQlmq2qrJk&list=PLGgUs9P1eAW0_pEDQjiCMNW517MB8nz00&index=22 (editado))
+```
+pol
+
+```
+https://www.youtube.com/watch?v=iW13Ih1nTKQ
+https://youtu.be/aXM3qL4Ukbg
+
+```
+otro
+```
+ https://www.youtube.com/watch?v=juQlmq2qrJk&list=PLGgUs9P1eAW0_pEDQjiCMNW517MB8nz00&index=22 
+
+## Actualizar cdn:
+
+```
+https://vuejs.org/guide/quick-start.html#using-vue-from-cdn
+```

@@ -32,6 +32,10 @@ SELECT * FROM farmacia.egreso_medicamento where id_medicamento = 668 and tamano 
 ```
 SELECT * FROM farmacia.egreso_temp where id_medicamento = 668 and tamano = 10 and lote = 'LIC129 (R)';
 ```
+```
+SELECT * FROM farmacia.egresox_medicamento where id_medicamento = 668 and tamano = 15 and lote = 'LIC132 (R)';
+
+```
 ### **HC**
 
 > Base de Datos: exportar del servidor

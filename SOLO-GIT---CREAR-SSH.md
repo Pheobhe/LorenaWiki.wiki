@@ -1,4 +1,9 @@
  
+# Crear clave global en git by Pollo
+```
+https://wiki.mjus.gba.gob.ar/es/home/instructivos/gitlab-acces-token
+```
+
 ***
 
 > > IMPORTANTE: Cuando vuelvo a fabrica el celu tengo que entrar a gitlab, edit profile, account saco el factor y lo vuelvo a generar, me tira un QR, y lo uso para ambos SO.

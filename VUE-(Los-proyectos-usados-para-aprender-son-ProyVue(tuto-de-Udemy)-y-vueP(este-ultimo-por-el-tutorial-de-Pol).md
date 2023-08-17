@@ -43,6 +43,11 @@ https://www.youtube.com/watch?v=iW13Ih1nTKQ
 ```
   https://neunapp.com/contenido 
 ```
+ Donde buscar tipos de letras (fuentes)
+
+```google fonts
+```
+
 
 otro
 ```

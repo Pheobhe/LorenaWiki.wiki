@@ -39,18 +39,23 @@ pol
 https://www.youtube.com/watch?v=iW13Ih1nTKQ
 
 ```
- Donde buscar instalacion de componentes faltantes: (logueada con correo de gmail de mjus)
+
+
 ```
+ Donde buscar instalacion de componentes faltantes: (logueada con correo de gmail de mjus)
+
   https://neunapp.com/contenido 
 ```
+
+```
  Donde buscar tipos de letras (fuentes)
+ Google fonts
 
-```google fonts
 ```
 
-
+```
 otro
-```
+
  https://www.youtube.com/watch?v=juQlmq2qrJk&list=PLGgUs9P1eAW0_pEDQjiCMNW517MB8nz00&index=22 
 
 ## Actualizar cdn:

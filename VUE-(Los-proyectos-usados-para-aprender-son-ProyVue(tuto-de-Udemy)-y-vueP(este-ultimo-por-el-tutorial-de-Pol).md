@@ -39,6 +39,11 @@ pol
 https://www.youtube.com/watch?v=iW13Ih1nTKQ
 
 ```
+ Donde buscar instalacion de componentes faltantes:
+```
+  https://www.youtube.com/@Neunapp
+```
+
 otro
 ```
  https://www.youtube.com/watch?v=juQlmq2qrJk&list=PLGgUs9P1eAW0_pEDQjiCMNW517MB8nz00&index=22 

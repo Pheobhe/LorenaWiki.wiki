@@ -39,9 +39,9 @@ pol
 https://www.youtube.com/watch?v=iW13Ih1nTKQ
 
 ```
- Donde buscar instalacion de componentes faltantes:
+ Donde buscar instalacion de componentes faltantes: (logueada con correo de gmail de mjus)
 ```
-  https://neunapp.com/contenido
+  https://neunapp.com/contenido 
 ```
 
 otro

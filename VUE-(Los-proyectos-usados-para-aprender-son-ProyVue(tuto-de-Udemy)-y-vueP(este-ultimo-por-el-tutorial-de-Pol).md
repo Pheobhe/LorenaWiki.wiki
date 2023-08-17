@@ -41,7 +41,7 @@ https://www.youtube.com/watch?v=iW13Ih1nTKQ
 ```
  Donde buscar instalacion de componentes faltantes:
 ```
-  https://www.youtube.com/@Neunapp
+  https://neunapp.com/contenido
 ```
 
 otro

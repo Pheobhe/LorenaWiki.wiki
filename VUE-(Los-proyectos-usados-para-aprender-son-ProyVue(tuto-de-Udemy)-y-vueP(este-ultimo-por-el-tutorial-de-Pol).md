@@ -39,7 +39,10 @@ pol
 https://www.youtube.com/watch?v=iW13Ih1nTKQ
 
 ```
-
+## Vue Router:
+```
+https://router.vuejs.org/installation.html#Installation
+```
 
 ```
  Donde buscar instalacion de componentes faltantes: (logueada con correo de gmail de mjus)

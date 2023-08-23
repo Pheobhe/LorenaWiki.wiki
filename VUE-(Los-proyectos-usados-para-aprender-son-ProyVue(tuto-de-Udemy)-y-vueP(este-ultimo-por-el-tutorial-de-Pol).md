@@ -39,7 +39,9 @@ pol
 https://www.youtube.com/watch?v=iW13Ih1nTKQ
 
 ```
-## Vue Router:
+## Vue Router: pero siempre es recomendable instalar router con vue cli: "vue add router"
+
+
 ```
 https://router.vuejs.org/installation.html#Installation
 ```

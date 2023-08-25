@@ -7,6 +7,17 @@ Lorena Wiki DPIyCMJYDDHH
 > > Configurar Config.php y Database.php
 > Aplicación:Bajarla desde producción
 
+## p1 en bd:
+
+```
+SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
+
+CREATE DEFINER=`root`@`localhost` FUNCTION `p1`() RETURNS int(11)
+    NO SQL
+    DETERMINISTIC
+return @p1
+
+```
 ### Consultas para ubicar la diferencias de stock:
 ```
 Filtro el medicamento desde farmacia central, en Consulta, General, por articulo,

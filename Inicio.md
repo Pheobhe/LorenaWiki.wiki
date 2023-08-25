@@ -7,6 +7,7 @@ Lorena Wiki DPIyCMJYDDHH
 > > Configurar Config.php y Database.php
 > Aplicación:Bajarla desde producción
 
+
 ## p1 en bd:
 
 ```
@@ -16,7 +17,7 @@ CREATE DEFINER=`root`@`localhost` FUNCTION `p1`() RETURNS int(11)
     NO SQL
     DETERMINISTIC
 return @p1
-
+```
 ```
 ### Consultas para ubicar la diferencias de stock:
 ```

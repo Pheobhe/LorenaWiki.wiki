@@ -1,15 +1,23 @@
 Lorena Wiki DPIyCMJYDDHH
 # **DPSP**
 ### **Farmacia**
-> Base de Datos: exportar del servidor
-> > Producción en SPB: Export to Dump Proyect Folder (en importación a local eliminar "/*!50013 DEFINER=`salud`@`172.16.1.215` SQL SECURITY DEFINER */" del archivo 
-> > farmacia.routines
-> > Configurar Config.php y Database.php
-> Aplicación:Bajarla desde producción
+```
+En importación a local eliminar  del archivo farmacia.routines :
 
+ "/*!50013 DEFINER=salud@172.16.1.215 SQL SECURITY DEFINER */"
+```
+```
+Configurar Config.php y Database.php como local
+```
+```
+user admin: [admin@admin.gob.ar](mailto:admin@admin.gob.ar) pass: DPSP-%BG756
+```
 
+## Una vez realizada la importación agregar la function a la bd:
+
+```
 ## p1 en bd:
-
+```
 ```
 SET GLOBAL sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
 
@@ -18,6 +26,15 @@ CREATE DEFINER=`root`@`localhost` FUNCTION `p1`() RETURNS int(11)
     DETERMINISTIC
 return @p1
 ```
+
+
+> Base de Datos: exportar del servidor
+> > Producción en SPB: Export to Dump Proyect Folder (en importación a local eliminar "/*!50013 DEFINER=`salud`@`172.16.1.215` SQL SECURITY DEFINER */" del archivo 
+> > farmacia.routines
+> > Configurar Config.php y Database.php
+> Aplicación:Bajarla desde producción
+
+
 ```
 ### Consultas para ubicar la diferencias de stock:
 ```

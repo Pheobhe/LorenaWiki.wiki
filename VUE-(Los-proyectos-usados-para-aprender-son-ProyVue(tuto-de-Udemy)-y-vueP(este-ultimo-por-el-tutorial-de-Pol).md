@@ -68,3 +68,19 @@ otro
 ```
 https://vuejs.org/guide/quick-start.html#using-vue-from-cdn
 ```
+
+### PROYECTO Destinos(Debora)
+
+```
+# En un terminal
+ pull a la app destino desde rama 6-solucionar-error-de-cors
+ cd api
+ npm install
+ npm run start
+
+```
+```
+# En otro terminal
+ docker compose build
+ docker compose up
+```

@@ -32,6 +32,19 @@
 
 ***
 
+***
+### VPN MJUS NUEVA
+```
+ https://links.fortinet.com/forticlient/deb/vpnagent 
+
+ https://drive.mjus.gba.gob.ar/index.php/s/SPEDQMsnwR6HqfK 
+
+Contraseña: 3M8EwGMGZb
+```
+***
+
+
+
 ### Instalar Discord
 
 1. sudo apt update

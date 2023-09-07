@@ -9,6 +9,8 @@ sudo mkdir -p /etc/mysql/conf.d
 sudo apt install mysql-server
 Nota: asegúrese de hacer una copia de seguridad de sus datos , porque estos comandos borrarán todos sus datos de MySQL .
 ```
+
+
 # Para restablecer la contraseña:
 
 ```

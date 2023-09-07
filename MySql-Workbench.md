@@ -1,3 +1,14 @@
+# Error en mysql:
+```
+Probé esto y funcionó:
+
+sudo apt autoremove --purge mysql-server\* mariadb-server\*
+sudo rm -rf /var/lib/mysql
+sudo rm -rf /etc/mysql/
+sudo mkdir -p /etc/mysql/conf.d
+sudo apt install mysql-server
+Nota: asegúrese de hacer una copia de seguridad de sus datos , porque estos comandos borrarán todos sus datos de MySQL .
+```
 # Para restablecer la contraseña:
 
 ```

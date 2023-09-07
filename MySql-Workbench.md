@@ -1,5 +1,6 @@
 # Para restablecer la contraseña:
 
+```
 * Detener mysql: sudo /etc/init.d/mysql stop o sudo service mysql stop
 * Inicie MySQL en modo seguro: sudo mysqld_safe --skip-grant-tables &
 * Inicie sesión en MySQL usando root: mysql -u root
@@ -11,19 +12,23 @@
 * Iniciar sesión con una nueva contraseña : mysql -u root -p
 * ver bases de datos: dentro de mysql : sudo mysql --user=root mysql : show databases;
 * *En mi caso al root, le puse P: rrot y al userAlc: p 123456.
-
+```
+```
 [Link Instalacion en Ubuntu](https://muylinux.xyz/como-instalar-mysql-workbench-en-ubuntu-20-04/)
 > 1. Recordar copiar la versión del paquete descargado
 > 2. Recordar verificar la versión del SO
-
+```
+```
 ### ERROR 1045 (28000): Acceso denegado para el usuario 'root'@'localhost' (con contraseña: SÍ)
 [Solucion](https://dev-to.translate.goog/navidmansuri5155/how-to-slow-error-1045-28000-access-denied-for-user-root-localhost-using-password-yes-33cp?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=sc)
-
+```
 ### Instalar Xampp
+```
 > Ver version de Xampp "php -v"
 > > [Tuto Xampp](https://todoxampp.com/descargar-e-instalar-xampp-para-linux-ubuntu/#descargar_xampp)
-
+```
 ### Instalar Mysql Workbench
+```
 [Tuto Instalacion](https://www.youtube.com/watch?v=_RauQZZlBaA)
 > sudo apt-get update
 > sudo apt-get upgrade
@@ -56,7 +61,9 @@
 
 mysql -h localhost -u root -p
 
+```
 ### Permisos cuando quiero acceder local
+```
 > Para mi usuario root@localhost mysql durante la instalación, se le asignó un complemento llamado auth_socket, que permite que el usuario 
 > "root" de Unix inicie sesión como un usuario "root" de mysql sin contraseña, pero no permite iniciar sesión como otro usuario de Unix.  
 > Entonces, para solucionarlo, debe desactivar este complemento y configurar la autenticación habitual:
@@ -65,11 +72,12 @@ mysql -h localhost -u root -p
 > > > Verá "mysql >", lo que significa que se ha conectado a mysql como usuario 'raíz' de Unix y puede escribir consultas SQL.
 > > > ingrese la consulta SQL para cambiar la forma en que iniciará sesión:
 > > > ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
-
+```
 ### Info de conecciones
+```
 ![image](https://user-images.githubusercontent.com/88856308/225301533-e53dddc2-f56d-4ab2-aae1-5ccd38acb493.png)
 ![image](https://user-images.githubusercontent.com/88856308/225301672-543433b2-8547-4a01-97b7-c6d70b7cb33b.png)
 ![image](https://user-images.githubusercontent.com/88856308/225301722-83eb8643-442f-45ed-bd2a-557b6cc8c68d.png)
-
+```
 
 

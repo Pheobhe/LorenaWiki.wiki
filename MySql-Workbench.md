@@ -25,6 +25,12 @@ Nota: asegúrese de hacer una copia de seguridad de sus datos , porque estos com
 * Iniciar sesión con una nueva contraseña : mysql -u root -p
 * ver bases de datos: dentro de mysql : sudo mysql --user=root mysql : show databases;
 * *En mi caso al root, le puse P: rrot y al userAlc: p 123456.
+    ```
+    mysql> CREATE USER ‘lorena’@’%’ IDENTIFIED BY ‘lorena’
+    -> SHOW GRANTS FOR ‘lorena’@’%’
+    -> GRANT ALL PRIVILEGES ON * . * TO 'lorena'@'%'
+    -> FLUSH PRIVILEGES
+    ```
 ```
 ```
 [Link Instalacion en Ubuntu](https://muylinux.xyz/como-instalar-mysql-workbench-en-ubuntu-20-04/)
@@ -61,15 +67,15 @@ Nota: asegúrese de hacer una copia de seguridad de sus datos , porque estos com
 
 [phpmyadmin](https://www.digitalocean.com/community/tutorials/crear-un-nuevo-usuario-y-otorgarle-permisos-en-mysql-es)
 
-> CREATE USER ‘newuser’@’%’ IDENTIFIED BY ‘user_password’;
+> CREATE USER ‘lorena’@’%’ IDENTIFIED BY ‘lorena’
 
-> ver privilegios de ese user SHOW GRANTS FOR ‘username’@’localhost’;
+> ver privilegios de ese user SHOW GRANTS FOR ‘lorena’@’%’
 
-> asigno los permisos para esa bd en especifico : GRANT type_of_permission ON database_name.table_name TO ‘username’@’localhost’;
+> asigno los permisos para esa bd en especifico : GRANT type_of_permission ON database_name.table_name TO ‘username’@’localhost’
 
-> GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
+> GRANT ALL PRIVILEGES ON * . * TO 'lorena'@'%'
 
-> FLUSH PRIVILEGES;;
+> FLUSH PRIVILEGES
 
 
 mysql -h localhost -u root -p
@@ -86,7 +92,7 @@ mysql -h localhost -u root -p
 > > > ingrese la consulta SQL para cambiar la forma en que iniciará sesión:
 > > > ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
 ```
-### Info de conecciones
+### Info de conexiones
 ```
 ![image](https://user-images.githubusercontent.com/88856308/225301533-e53dddc2-f56d-4ab2-aae1-5ccd38acb493.png)
 ![image](https://user-images.githubusercontent.com/88856308/225301672-543433b2-8547-4a01-97b7-c6d70b7cb33b.png)

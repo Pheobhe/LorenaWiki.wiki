@@ -13,6 +13,8 @@
 
    sudo pecl install mcrypt-1.0.5 (para la v 8.1)
    
+  ### Para editar archivo php.ini desde consola: sudo gedit /etc/php/8.1/cli/php.ini
+
    ;extension=/usr/lib/php/20190902/mcrypt.so
    ;extension=mcrypt.so
 

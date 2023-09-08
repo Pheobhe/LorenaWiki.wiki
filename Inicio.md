@@ -2,6 +2,9 @@ Lorena Wiki DPIyCMJYDDHH
 # **DPSP**
 ### **Farmacia**
 ```
+dig farmacia-qa.mjus.gba.gob.ar +short
+```
+```
 En importación a local eliminar  del archivo farmacia.routines :
 
  "/*!50013 DEFINER=salud@172.16.1.215 SQL SECURITY DEFINER */"

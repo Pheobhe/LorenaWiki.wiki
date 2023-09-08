@@ -1,5 +1,27 @@
 # Farmacia:
 
+## Errores Codegniter:
+  ``` 
+   An Error Was Encountered:   The Encrypt library requires the Mcrypt extension.
+   Solucion:
+    
+   sudo apt-get install php-pear php8.1-dev
+   sudo apt-get -y install gcc make autoconf libc-dev pkg-config
+   sudo apt-get -y install gcc make autoconf libc-dev pkg-config
+   sudo apt-get -y install libmcrypt-dev
+   Puede elegir su versión de mcrypt según la versión de php [Leer](https://pecl.php.net/package/mcrypt)
+
+   sudo pecl install mcrypt-1.0.5 (para la v 8.1)
+   
+   ;extension=/usr/lib/php/20190902/mcrypt.so
+   ;extension=mcrypt.so
+
+   También puedes reiniciar php-fpm
+
+   sudo service php7.4-fpm restart
+   Finalmente, ¿cómo puedo verificar que mycrpt esté instalado o no? (Nota: cierre su terminal y ábralo nuevamente)
+   php -m | grep mcrypt
+  ```
 ```
  Clonar desde gitLab el proyecto a local rama origin/produccionserver por https
 ```

@@ -19,3 +19,9 @@ pecl install mcrypt
 Agregar extension=mcrypt.so en php.ini : sudo nano /etc/php/8.1/cli/php.ini
         Save the file ctrl+X, type Y, and hit the Enter key.
 ```
+
+## Error Message: Use of undefined constant status - assumed 'status' (this will throw an Error in a future version of PHP)
+    Severity: Notice Message: Undefined variable: result .. etc
+```
+ Agregar comillas simples a las variables del modelo en el cual tira ese error
+```

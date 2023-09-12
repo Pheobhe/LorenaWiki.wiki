@@ -36,7 +36,7 @@ https://www.udemy.com/course/vue-3-js-iniciate-en-este-framework/learn/lecture/2
 pol
 
 ```
-https://www.youtube.com/watch?v=iW13Ih1nTKQ
+https://www.youtube.com/watch?v=Gbj-cIOkdO8&t=24s
 
 ```
 ```

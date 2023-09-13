@@ -1,11 +1,9 @@
 ##  Error: undefined property load intelephense 1014 en codeigniter
 
 ```
-Solucion: deshabilitar diagnostico en composer.json:  
-	"suggest": {
-		
-		"intelephense.diagnostics.undefinedProperties": "false"
-	},
+Ir a Archivos, Preferencias, Configuracion, buscar Intelephense y deshabilitar: diagnostics enabled = false
+![image](https://github.com/Pheobhe/LorenaWiki/assets/88856308/4eb7424c-625e-45a6-a6a6-2048f08a6722)
+
 ```
 
 ## Install Php Mcrypt extension on Ubuntu 22.04

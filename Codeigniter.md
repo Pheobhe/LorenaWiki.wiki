@@ -25,6 +25,7 @@ Agregar extension=mcrypt.so en php.ini : sudo nano /etc/php/8.1/cli/php.ini
 ```
  Agregar comillas simples a las variables del modelo en el cual tira ese error
 ```
-
-
+```
+Sabersi mcrypt esta ejecutando: php --ri mcrypt
+```
 # Importante agregar carpeta sessions

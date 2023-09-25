@@ -93,10 +93,10 @@ mysql -h localhost -u root -p
 > > > ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
 ```
 ### Info de conexiones
-```
+
 ![image](https://user-images.githubusercontent.com/88856308/225301533-e53dddc2-f56d-4ab2-aae1-5ccd38acb493.png)
 ![image](https://user-images.githubusercontent.com/88856308/225301672-543433b2-8547-4a01-97b7-c6d70b7cb33b.png)
 ![image](https://user-images.githubusercontent.com/88856308/225301722-83eb8643-442f-45ed-bd2a-557b6cc8c68d.png)
-```
+
 
 

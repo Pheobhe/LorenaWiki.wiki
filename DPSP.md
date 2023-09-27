@@ -60,10 +60,31 @@ $config['base_url'] = 'https://www.spb.gba.gov.ar/farmacia'; X $config['base_url
 
 ```
 https://10.42.8.81/libreria/index.php/Dashboard# 
-
+conexion MJus:
+seridor 10.42.8.81
+User:Server_Sistemas
+Pass Dpsp2020-fp
 ```
 
 ```
 http://localhost/phpmyadmin/index.php
+
+```
+
+### TODO SALUD desp modificarlo
+```
+[18:37, 11/5/2023] Berni Iturrald: y accede por escritorio remoto a la 10.42.8.81
+[18:37, 11/5/2023] Berni Iturrald: con tus credenciales de la pc de salud
+[19:10, 12/5/2023] Berni Iturrald: lore
+[19:10, 12/5/2023] Berni Iturrald: ya esta
+[19:10, 12/5/2023] Berni Iturrald: podes probarlo
+[19:10, 12/5/2023] Berni Iturrald: https://sistemassalud.mjus.gba.gob.ar/www/unificado/
+[19:10, 12/5/2023] Berni Iturrald: https://sistemassalud.mjus.gba.gob.ar/MESYA/
+[19:10, 12/5/2023] Berni Iturrald: https://sistemassalud.mjus.gba.gob.ar/libreria/
+[0:57, 12/5/2023] Berni Iturrald: después de la migracion seria
+https://sistemassalud.mjus.gba.gob.ar/libreria/
+https://sistemassalud.mjus.gba.gob.ar/mesya
+[0:57, 12/5/2023] Berni Iturrald: y seria la 10.42.8..81
+
 
 ```

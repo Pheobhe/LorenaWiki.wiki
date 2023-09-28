@@ -1,1 +1,1 @@
-Welcome to the LorenaWiki wiki!
+sudo nano /etc/hosts 

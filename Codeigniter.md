@@ -1,3 +1,6 @@
+## consultar json
+https://jsonformatter.curiousconcept.com/#
+
 ##  Error: undefined property load intelephense 1014 en codeigniter
 
 ```

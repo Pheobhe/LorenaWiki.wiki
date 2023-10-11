@@ -1,3 +1,9 @@
+## Debbuger: cuando necesito inspeccionar valores.
+
+````
+Colocar debbuger; como punto de interrupcion en calquier archivo js, ir ejecutando paso a paso y colocar funciones, variables, constantes en console para inspeccionar sus valores.
+````
+
 ## consultar json
 https://jsonformatter.curiousconcept.com/#
 

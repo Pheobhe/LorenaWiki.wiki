@@ -53,6 +53,9 @@ $config['base_url'] = 'https://www.spb.gba.gov.ar/farmacia'; X $config['base_url
 
 # Libreria:
 
+```
+Para acceder a la db, entro a la virtual 10.42.8.81, como localhost y root sin pass, ahi modifico los usuarios
+```
 
 ```
  Acceder por Remmina
@@ -61,7 +64,7 @@ $config['base_url'] = 'https://www.spb.gba.gov.ar/farmacia'; X $config['base_url
 ```
 https://10.42.8.81/libreria/index.php/Dashboard# 
 conexion MJus:
-seridor 10.42.8.81
+servidor 10.42.8.81
 User:Server_Sistemas
 Pass Dpsp2020-fp
 ```

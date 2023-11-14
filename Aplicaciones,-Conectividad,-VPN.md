@@ -54,16 +54,16 @@ Chequear el estado de discrod: https://discordstatus.com/
 ## https://www.followchain.org/sorry-you-have-been-blocked-discord/    para verificar los errores y como solucionarlos
 
 ```
-1. sudo apt update
+ sudo apt update
 ```
 ```
-2. cd ~/Descargas
+ cd ~/Descargas
 ```
 ```
-3. wget -O discord.deb "https://discordapp.com/api/download?platform=linux&format=deb"
+ wget -O discord.deb "https://discordapp.com/api/download?platform=linux&format=deb"
 ```
 ```
-4. sudo apt install ./discord.deb
+ sudo apt install ./discord.deb
 ```
 
 ***

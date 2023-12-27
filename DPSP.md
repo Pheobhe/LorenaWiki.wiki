@@ -1,5 +1,10 @@
 # Farmacia:
 
+#Entrar a farmacia qa
+```
+https://farmacia-qa.mjus.gba.gob.ar/
+ ```
+
 ## Errores Codegniter:
   ``` 
    An Error Was Encountered:   The Encrypt library requires the Mcrypt extension.

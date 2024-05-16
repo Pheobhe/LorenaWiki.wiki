@@ -1,8 +1,12 @@
 # Farmacia:
 
-#Entrar a farmacia qa
+# Entrar a Farmacia qa
 ```
 https://farmacia-qa.mjus.gba.gob.ar/
+ ```
+# Entrar a Libreria qa
+```
+https://libreria-qa.mjus.gba.gob.ar/
  ```
 
 ## Errores Codegniter:

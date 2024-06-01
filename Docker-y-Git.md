@@ -1,3 +1,5 @@
+# cuando no funciona luego de formatear la note docker compose build uso: sudo chmod 666 /var/run/docker.sock
+
 # Si tengo problemas con el contenedor local,  no me permite hacer un pull, en terminal de vsc:
 
 ```

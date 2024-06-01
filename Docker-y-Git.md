@@ -1,19 +1,39 @@
-# cuando no funciona luego de formatear la note docker compose build uso: sudo chmod 666 /var/run/docker.sock
+# cuando no funciona luego de formatear la note docker compose build uso: 
 
+sudo chmod 666 /var/run/docker.sock
+```
 # Si tengo problemas con el contenedor local,  no me permite hacer un pull, en terminal de vsc:
+```
 
 ```
 ls -a
+```
+```
 cd..
+```
+```
 ls
+```
+```
 mkdir auxiliar (ejemplo)"y el nombre del directorio donde voy a generar una copia"
-mv farmacia/ auxiliar/
-ls nuevamente para listar
-git clone https://gitlab.mjus.gba.gob.ar/dpsp-salud-penitenciaria/farmacia.git
-cd farmacia/ vuelvo a la ruta del proyecto
-git pull
+``````
 
 ```
+mv farmacia/ auxiliar/
+```
+```
+ls nuevamente para listar
+```
+```
+git clone https://gitlab.mjus.gba.gob.ar/dpsp-salud-penitenciaria/farmacia.git
+```
+```
+cd farmacia/ vuelvo a la ruta del proyecto
+```
+```
+git pull
+```
+
 
 # 1. Si un contenedor corre en un puerto, no puedo correr otro contenedor en el mismo
 # ERRORES:

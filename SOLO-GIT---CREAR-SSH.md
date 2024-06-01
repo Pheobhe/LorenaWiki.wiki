@@ -16,9 +16,13 @@ https://wiki.mjus.gba.gob.ar/es/home/instructivos/gitlab-acces-token
 ## GITBASH como Administrador
 > >  git config --global user.name 'Lorena Defalco'
 > >  git config --global user.email 'ledefa.mjus@gmail.com'
+> >  git config --global user.email 'l.defalco@mjus.gba.gob.ar'
 
 > > > Lorena Defalco@DESKTOP-2QCN4F7 MINGW64 ~ (master)
 > > > $ ssh-keygen -t rsa -b 4096 -C 'ledefa.mjus@gmail.com'
+> >  o
+> > > 
+
 > > > Generating public/private rsa key pair.
 > > > Enter file in which to save the key (/c/Users/Lorena Defalco/.ssh/id_rsa):
 > > > Created directory '/c/Users/Lorena Defalco/.ssh'.

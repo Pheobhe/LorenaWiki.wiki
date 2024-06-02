@@ -102,4 +102,24 @@ mysql -h localhost -u root -p
 ![image](https://user-images.githubusercontent.com/88856308/225301722-83eb8643-442f-45ed-bd2a-557b6cc8c68d.png)
 
 
-
+```
+para farmacia: 
+  puerto: 3310
+  DB_HOST=database
+  DB_USER=root
+  DB_PASS=una_pass
+  DB_NAME=farmacia  
+  puerto: 3311
+  DB_OLD_HOST=database19a23
+  DB_OLD_USER=root
+  DB_OLD_PASS=una_pass_old
+  DB_OLD_NAME=farmacia
+```
+```
+Para libreria:
+  Puero: 3310
+  DB_HOST=database
+  DB_USER=root
+  DB_PASS=una_pass
+  DB_NAME=libreria  
+```

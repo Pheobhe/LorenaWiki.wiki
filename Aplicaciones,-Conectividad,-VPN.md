@@ -70,7 +70,15 @@ Chequear el estado de discrod: https://discordstatus.com/
 ### Instalar Docker
  
 Link 
-> https://docs.docker.com/engine/install/ubuntu/
+> https://docs.docker.com/engine/install/ubuntu/    
+  x apt +   Instalar packages
+
+Link post instalacion
+> https://docs.docker.com/engine/install/linux-postinstall/
+
+```
+ sudo usermod -aG docker $USER
+```
 
 ***
 

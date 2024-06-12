@@ -117,7 +117,7 @@ para farmacia:
 ```
 ```
 Para libreria:
-  Puero: 3310
+  Puero: 3312
   DB_HOST=database
   DB_USER=root
   DB_PASS=una_pass

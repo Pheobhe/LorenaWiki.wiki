@@ -1,5 +1,5 @@
 ####  Orden usuarios firmantes:
- 1. Agente + Revisor (que es el mismo) Lujan
+ 1. Agente + Revisor (que es el mismo) MELINA YANEL GALLEGOS EFFIO
  2. Superior directo
  3. Director de Personal 
 

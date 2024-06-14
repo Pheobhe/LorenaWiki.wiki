@@ -3,9 +3,34 @@
 ```
 sudo chmod 666 /var/run/docker.sock
 ```
-# Si tengo problemas con el contenedor local,  no me permite hacer un pull, en terminal de vsc:
+
+# Si desea ejecutar Docker como usuario no root, debe agregarlo al grupo de Docker.
+
+   * Cree el grupo acoplable si no existe
+```
+$ sudo groupadd docker
+```
+   * Agregue su usuario al grupo de Docker.
+```
+$ sudo usermod -aG docker $USER
+```
+   * Inicie sesión en el nuevo dockergrupo (para evitar tener que cerrar sesión/iniciar sesión nuevamente; pero si no es suficiente, intente   reiniciar):
+```
+$ newgrp docker
+```
+   * Compruebe si Docker se puede ejecutar sin root
+```
+$ docker run hello-world
+```
+ * Reinicie si aún aparece el error
+
+```
+$ reboot
 ```
 
+
+# Si tengo problemas con el contenedor local,  no me permite hacer un pull, en terminal de vsc:
+```
 ```
 ls -a
 ```

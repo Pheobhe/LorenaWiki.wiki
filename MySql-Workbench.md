@@ -18,13 +18,13 @@ Nota: asegúrese de hacer una copia de seguridad de sus datos , porque estos com
 * Inicie MySQL en modo seguro: sudo mysqld_safe --skip-grant-tables &
 * Inicie sesión en MySQL usando root: mysql -u root
 * Seleccione la base de datos MySQL para usar: use mysql;
-* Restablecer la contraseña: ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
+* Restablecer la contraseña: ALTER USER 'root'@'localhost' IDENTIFIED BY '1234';
 * Vaciar los privilegios:FLUSH PRIVILEGES;
 * Quit
 * Reiniciar el servidor: sudo service mysql start
 * Iniciar sesión con una nueva contraseña : mysql -u root -p
 * ver bases de datos: dentro de mysql : sudo mysql --user=root mysql : show databases;
-* *En mi caso al root, le puse P: rrot y al userAlc: p 123456.
+* *En mi caso al root, le puse P: 1234 y al userAlc: p 123456.
     ```
     mysql> CREATE USER ‘lorena’@’%’ IDENTIFIED BY ‘lorena’
     -> SHOW GRANTS FOR ‘lorena’@’%’

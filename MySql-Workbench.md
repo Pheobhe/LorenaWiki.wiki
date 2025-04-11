@@ -1,3 +1,8 @@
+#PARA ESTABLECER LAS CONEXIONES DE MYSQL WORKBENCH USO LOS PARAMETROS DE VSC
+#Libreria: user=user pass=pass puerto 3312
+#Farmacia: user=user pass=pass puerto 3310
+#FarmaciaOld: user=user_old pass=pass_old puerto 3311
+  
 # Error en mysql:
 ```
 Probé esto y funcionó:

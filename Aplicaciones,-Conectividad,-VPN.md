@@ -1,6 +1,6 @@
 [Acceso a documentos para instalar VPN](https://archivos.dpt.gba.gob.ar/index.php/s/ZRsmo2mS43Rz96t)
 > Password: RtGTwrqzGXdrrqz
-> > correo mjus con fecha 02/07/2021 = DPT, 
+> > correo mjus oficial con fecha 02/07/2021 = DPT, 11/08/2023 dpiycom
 ### Identidad: 
 
       1. General: 

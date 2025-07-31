@@ -1,7 +1,25 @@
-systemctl stop mysql destengo el sql
-sudo mkdir -p /var/run/mysqld cree el directorio que no encontraba
+* cree el directorio que no encontraba
+```
+stop mysql destengo el sql
+```
+```
+sudo mkdir -p /var/run/mysqld 
+```
+```
 sudo chown mysql:mysql /var/run/mysqld
+```
+```
 sudo mysqld_safe --skip-grant-tables &
+```
+```
 mysql -u root
-mysql> FLUSH PRIVILEGES; doy priv
-mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'lorena'; aca cambio la pass
+```
+*doy priv
+```
+mysql> FLUSH PRIVILEGES; 
+```
+
+*aca cambio la pass
+```
+mysql> ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'lorena'; 
+```

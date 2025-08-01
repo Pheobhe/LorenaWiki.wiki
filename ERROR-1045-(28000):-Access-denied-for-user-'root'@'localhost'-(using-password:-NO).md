@@ -1,6 +1,7 @@
 * cree el directorio que no encontraba
+*detengo el sql
 ```
-stop mysql destengo el sql
+sudo systemctl stop mysql 
 ```
 ```
 sudo mkdir -p /var/run/mysqld 

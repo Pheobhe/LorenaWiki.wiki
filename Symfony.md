@@ -1,18 +1,27 @@
-# Informacion y todo lo referente al framework
+# Informacion y todo lo referente al framework CLI
 
-https://symfony-com.translate.goog/doc/current/setup.html?_x_tr_sl=en&_x_tr_tl=es&_x_tr_hl=es&_x_tr_pto=op,sc
+[Pagina Symfony](https://symfony.com/doc/7.4/setup.html)
 
-Es importante el orden de instalacion: 
+Es importante el orden de instalación: 
 
-1. xampp     https://www.apachefriends.org/es/index.html
+1. php  y mysql     [php&mysql](https://www.digitalocean.com/community/tutorials/how-to-install-lamp-stack-on-ubuntu)
 
-2. composer  https://getcomposer.org/download/  
+2. composer  [Composer](https://getcomposer.org/download/)
 
-> > sudo php composer-setup.php --filename=composer --install-dir=/bin
+>> Requerimientos:
+symfony check:requirements
+(php8.3 por que es la version que tengo)
+
+sudo apt-get install php8.3-mysql
+sudo apt-get install php8.3-mbstring
+sudo apt-get install php8.3-intl
+
 
 3. symfony   https://symfony.com/doc/current/setup.html 
 
 > > Insall Symfony CLI para Linux-Debian/Ubuntu
+
+
 
  En caso de error cuando quiero crear un proyecto nuevo, mirar si están instaladas las dependencias:
 

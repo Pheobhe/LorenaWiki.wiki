@@ -9,13 +9,21 @@ Es importante el orden de instalación:
 2. composer  [Composer](https://getcomposer.org/download/)
 
 >> Requerimientos:
+
+```
 symfony check:requirements
-(php8.3 por que es la version que tengo)
+```
+>>(php8.3 por que es la versión que tengo)
 
+```
 sudo apt-get install php8.3-mysql
+```
+```
 sudo apt-get install php8.3-mbstring
+```
+```
 sudo apt-get install php8.3-intl
-
+```
 
 3. symfony   https://symfony.com/doc/current/setup.html 
 
@@ -34,12 +42,14 @@ sudo apt-get install php8.3-intl
 > > sudo apt install php8.1-xml php8.1-dom php8.1-pdo 
 
 3. Verifico la versión con: 
-
-> > composer -v
-
+```
+ composer -v
+```
 4. Ayuda 
+```
+ composer -h  
 
-> > composer -h  
+```
 ***
 # Documentacion para Testing
 
@@ -59,21 +69,27 @@ sudo apt-get install php8.3-intl
 ***
 > Desinstalar/eliminar el paquete php-symfony-console:
 
-> > sudo apt remove php-symfony-console
-
-> > sudo apt autoclean && sudo apt autoremove
-
+```
+ sudo apt remove php-symfony-console
+```
+```
+ sudo apt autoclean && sudo apt autoremove
+```
 ***
 ## Crear un nuevo Proyecto nuevo:
 
 > > Primer comando, lo ejecuto en la carpeta donde quiero que se descargue :
   
-> > > symfony new --webapp my_proyect (es para crear app web, descarga dependencias y librerias necesarias
-
+> > > Para crear app web, descarga dependencias y librerías necesarias
+``` 
+ symfony new --webapp my_proyect 
+```
 > > Si necesitamos un proyecto con menos librerías y menos dependencias ejecutamos el siguiente comando:
 
-  > > > symfony new my_proyect (apl. consolas o microservicios)
-
+  > > > (apl. consolas o microservicios)
+```
+ symfony new my_proyect 
+```
    ## Correr la app creada:
 
 > > Desde la terminal en la carpeta ejecuto:

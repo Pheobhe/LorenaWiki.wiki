@@ -211,3 +211,13 @@ https://www.youtube.com/watch?v=AUmpOVXFmOw&list=PLC8ntN5__iMJGuQHtRaswkAPkMYdtO
 
 > php bin/phpunit tests/"la carpeta del test"/"nombre del test.php"
 ***
+
+
+symfony/orm-pack → instala todo lo necesario para trabajar con Doctrine ORM.
+doctrine/doctrine-bundle → el bundle que Symfony necesita.
+doctrine/doctrine-migrations-bundle → para manejar migraciones fácilmente.
+
+
+composer require symfony/orm-pack
+composer require doctrine/doctrine-bundle
+composer require doctrine/doctrine-migrations-bundle

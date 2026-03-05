@@ -18,7 +18,7 @@
 			Compresión de datos: [check] LZO adaptado (heredado)
 			Establecer tipo de dispositivo virtual: [check] TUN y nombre: dev
 		Seguridad:
-			Cifrado: BF-CBC reemplazado por AES-256-CBC
+			Cifrado: (5-3-2026) Predeterminado
 			Autenticación HMAC: SHA-1
 
 ***

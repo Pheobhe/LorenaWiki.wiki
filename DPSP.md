@@ -1,14 +1,24 @@
 # Farmacia:
 
+ ```
+pass Prod sadmin/admin = DPSP%BG866
+ ```
+
 # Entrar a Farmacia qa
 ```
 https://farmacia-qa.mjus.gba.gob.ar/
+ ```
+ ```
+pass Qa sadmin/admin = DPSP%BG756
+ ```
  ```
 # Entrar a Libreria qa
 ```
 https://libreria-qa.mjus.gba.gob.ar/
  ```
-
+ ```
+pass Libreria prod y qa = sadmin/admin = DPSP%BG756
+ ```
 ## Errores Codegniter:
   ``` 
    An Error Was Encountered:   The Encrypt library requires the Mcrypt extension.
